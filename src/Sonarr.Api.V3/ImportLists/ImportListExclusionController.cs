@@ -5,12 +5,12 @@ using FluentValidation;
 using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Core.Datastore;
 using NzbDrone.Core.ImportLists.Exclusions;
-using Sonarr.Http;
-using Sonarr.Http.Extensions;
-using Sonarr.Http.REST;
-using Sonarr.Http.REST.Attributes;
+using Feelarr.Http;
+using Feelarr.Http.Extensions;
+using Feelarr.Http.REST;
+using Feelarr.Http.REST.Attributes;
 
-namespace Sonarr.Api.V3.ImportLists
+namespace Feelarr.Api.V3.ImportLists
 {
     [V3ApiController]
     public class ImportListExclusionController : RestController<ImportListExclusionResource>

@@ -4,7 +4,7 @@ using FluentValidation.Validators;
 using NzbDrone.Common.Extensions;
 using NzbDrone.Core.Organizer;
 
-namespace Sonarr.Api.V3.Series
+namespace Feelarr.Api.V3.Series
 {
     public class SeriesFolderAsRootFolderValidator : PropertyValidator
     {

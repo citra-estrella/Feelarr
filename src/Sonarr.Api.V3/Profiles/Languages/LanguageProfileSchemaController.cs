@@ -2,10 +2,10 @@ using System;
 using System.Collections.Generic;
 using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Core.Languages;
-using Sonarr.Http;
-using Sonarr.Http.REST;
+using Feelarr.Http;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Profiles.Languages
+namespace Feelarr.Api.V3.Profiles.Languages
 {
     [V3ApiController("languageprofile/schema")]
     [Obsolete("Deprecated")]

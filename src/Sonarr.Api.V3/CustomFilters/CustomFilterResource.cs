@@ -3,9 +3,9 @@ using System.Dynamic;
 using System.Linq;
 using NzbDrone.Common.Serializer;
 using NzbDrone.Core.CustomFilters;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.CustomFilters
+namespace Feelarr.Api.V3.CustomFilters
 {
     public class CustomFilterResource : RestResource
     {

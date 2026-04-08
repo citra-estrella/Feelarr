@@ -7,11 +7,11 @@ using NzbDrone.Common.Extensions;
 using NzbDrone.Core.AutoTagging;
 using NzbDrone.Core.AutoTagging.Specifications;
 using NzbDrone.Core.Validation;
-using Sonarr.Http;
-using Sonarr.Http.REST;
-using Sonarr.Http.REST.Attributes;
+using Feelarr.Http;
+using Feelarr.Http.REST;
+using Feelarr.Http.REST.Attributes;
 
-namespace Sonarr.Api.V3.AutoTagging
+namespace Feelarr.Api.V3.AutoTagging
 {
     [V3ApiController]
     public class AutoTaggingController : RestController<AutoTaggingResource>

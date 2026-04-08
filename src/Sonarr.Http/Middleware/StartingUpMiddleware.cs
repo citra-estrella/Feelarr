@@ -3,13 +3,13 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using NzbDrone.Common.EnvironmentInfo;
 using NzbDrone.Common.Serializer;
-using Sonarr.Http.Extensions;
+using Feelarr.Http.Extensions;
 
-namespace Sonarr.Http.Middleware
+namespace Feelarr.Http.Middleware
 {
     public class StartingUpMiddleware
     {
-        private const string MESSAGE = "Sonarr is starting up, please try again later";
+        private const string MESSAGE = "Feelarr is starting up, please try again later";
         private readonly RequestDelegate _next;
         private readonly IRuntimeInfo _runtimeInfo;
 

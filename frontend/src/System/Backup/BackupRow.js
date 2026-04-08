@@ -99,7 +99,7 @@ class BackupRow extends Component {
 
         <TableRowCell>
           <Link
-            to={`${window.Sonarr.urlBase}${path}`}
+            to={`${window.Feelarr.urlBase}${path}`}
             noRouter={true}
           >
             {name}

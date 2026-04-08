@@ -3,7 +3,7 @@ using System.Linq;
 using NzbDrone.Core.MediaCover;
 using NzbDrone.Core.Tv;
 
-namespace Sonarr.Api.V3.Series
+namespace Feelarr.Api.V3.Series
 {
     public class SeasonResource
     {

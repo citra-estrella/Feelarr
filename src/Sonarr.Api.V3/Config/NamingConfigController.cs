@@ -5,11 +5,11 @@ using FluentValidation.Results;
 using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Common.Extensions;
 using NzbDrone.Core.Organizer;
-using Sonarr.Http;
-using Sonarr.Http.REST;
-using Sonarr.Http.REST.Attributes;
+using Feelarr.Http;
+using Feelarr.Http.REST;
+using Feelarr.Http.REST.Attributes;
 
-namespace Sonarr.Api.V3.Config
+namespace Feelarr.Api.V3.Config
 {
     [V3ApiController("config/naming")]
     public class NamingConfigController : RestController<NamingConfigResource>

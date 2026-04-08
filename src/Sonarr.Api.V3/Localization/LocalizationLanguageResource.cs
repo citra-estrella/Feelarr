@@ -1,4 +1,4 @@
-namespace Sonarr.Api.V3.Localization
+namespace Feelarr.Api.V3.Localization
 {
     public class LocalizationLanguageResource
     {

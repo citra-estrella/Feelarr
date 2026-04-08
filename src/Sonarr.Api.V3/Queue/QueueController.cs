@@ -16,12 +16,12 @@ using NzbDrone.Core.Profiles.Qualities;
 using NzbDrone.Core.Qualities;
 using NzbDrone.Core.Queue;
 using NzbDrone.SignalR;
-using Sonarr.Http;
-using Sonarr.Http.Extensions;
-using Sonarr.Http.REST;
-using Sonarr.Http.REST.Attributes;
+using Feelarr.Http;
+using Feelarr.Http.Extensions;
+using Feelarr.Http.REST;
+using Feelarr.Http.REST.Attributes;
 
-namespace Sonarr.Api.V3.Queue
+namespace Feelarr.Api.V3.Queue
 {
     [V3ApiController]
     public class QueueController : RestControllerWithSignalR<QueueResource, NzbDrone.Core.Queue.Queue>,

@@ -7,10 +7,10 @@ using NzbDrone.Core.Languages;
 using NzbDrone.Core.MediaFiles;
 using NzbDrone.Core.Parser.Model;
 using NzbDrone.Core.Qualities;
-using Sonarr.Api.V3.CustomFormats;
-using Sonarr.Http.REST;
+using Feelarr.Api.V3.CustomFormats;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.EpisodeFiles
+namespace Feelarr.Api.V3.EpisodeFiles
 {
     public class EpisodeFileResource : RestResource
     {

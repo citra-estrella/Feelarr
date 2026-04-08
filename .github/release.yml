@@ -2,7 +2,7 @@
   exclude:
     authors:
       - Weblate
-      - SonarrBot
+      - FeelarrBot
   categories:
     - title: Changes
       labels:

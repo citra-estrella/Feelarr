@@ -2,15 +2,15 @@ using NzbDrone.Common.Http;
 
 namespace NzbDrone.Common.Cloud
 {
-    public interface ISonarrCloudRequestBuilder
+    public interface IFeelarrCloudRequestBuilder
     {
         IHttpRequestBuilderFactory Services { get; }
         IHttpRequestBuilderFactory SkyHookTvdb { get; }
     }
 
-    public class SonarrCloudRequestBuilder : ISonarrCloudRequestBuilder
+    public class FeelarrCloudRequestBuilder : IFeelarrCloudRequestBuilder
     {
-        public SonarrCloudRequestBuilder()
+        public FeelarrCloudRequestBuilder()
         {
             Services = new HttpRequestBuilder("https://services.feelarr.tv/v1/")
                 .CreateFactory();

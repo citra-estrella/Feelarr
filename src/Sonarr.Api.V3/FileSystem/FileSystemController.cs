@@ -5,9 +5,9 @@ using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Common.Disk;
 using NzbDrone.Common.Extensions;
 using NzbDrone.Core.MediaFiles;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.FileSystem
+namespace Feelarr.Api.V3.FileSystem
 {
     [V3ApiController]
     public class FileSystemController : Controller

@@ -242,7 +242,7 @@ function EditImportListModalContent(props) {
               </FormGroup>
 
               <FormGroup>
-                <FormLabel>{translate('SonarrTags')}</FormLabel>
+                <FormLabel>{translate('FeelarrTags')}</FormLabel>
 
                 <FormInputGroup
                   type={inputTypes.TAG}

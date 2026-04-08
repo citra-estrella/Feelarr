@@ -59,15 +59,15 @@ namespace NzbDrone.Properties {
                 resourceCulture = value;
             }
         }
-        
+
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
         /// </summary>
-        internal static System.Drawing.Icon Sonarr
+        internal static System.Drawing.Icon Feelarr
         {
             get
             {
-                object obj = ResourceManager.GetObject("Sonarr", resourceCulture);
+                object obj = ResourceManager.GetObject("Feelarr", resourceCulture);
                 return ((System.Drawing.Icon)(obj));
             }
         }

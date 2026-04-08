@@ -2,7 +2,7 @@ using System;
 using NzbDrone.Core.ImportLists;
 using NzbDrone.Core.Tv;
 
-namespace Sonarr.Api.V3.ImportLists
+namespace Feelarr.Api.V3.ImportLists
 {
     public class ImportListResource : ProviderResource<ImportListResource>
     {

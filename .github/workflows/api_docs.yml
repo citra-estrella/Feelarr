@@ -10,8 +10,8 @@ on:
     paths:
       - ".github/workflows/api_docs.yml"
       - "docs.sh"
-      - "src/Sonarr.Api.*/**"
-      - "src/Sonarr.Http/**"
+      - "src/Feelarr.Api.*/**"
+      - "src/Feelarr.Http/**"
       - "src/**/*.csproj"
       - "src/*"
 
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   api_docs:
     runs-on: ubuntu-latest
-    if: github.repository == 'Sonarr/Sonarr'
+    if: github.repository == 'Feelarr/Feelarr'
     permissions:
       contents: write
     steps:
@@ -39,7 +39,7 @@ jobs:
         continue-on-error: true
         run: |
           git config --global user.email "development@feelarr.tv"
-          git config --global user.name "Sonarr"
+          git config --global user.name "Feelarr"
           git checkout -b api-docs
           git add src
           if git status | grep -q modified

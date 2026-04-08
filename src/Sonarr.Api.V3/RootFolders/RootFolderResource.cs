@@ -2,9 +2,9 @@
 using System.Linq;
 using NzbDrone.Common.Extensions;
 using NzbDrone.Core.RootFolders;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.RootFolders
+namespace Feelarr.Api.V3.RootFolders
 {
     public class RootFolderResource : RestResource
     {

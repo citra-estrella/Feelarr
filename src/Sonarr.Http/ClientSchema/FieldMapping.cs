@@ -1,6 +1,6 @@
 using System;
 
-namespace Sonarr.Http.ClientSchema
+namespace Feelarr.Http.ClientSchema
 {
     public class FieldMapping
     {

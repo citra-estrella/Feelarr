@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Core.MediaFiles;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.Episodes
+namespace Feelarr.Api.V3.Episodes
 {
     [V3ApiController("rename")]
     public class RenameEpisodeController : Controller

@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Http;
 using NzbDrone.Common.EnvironmentInfo;
 using NzbDrone.Common.Extensions;
 
-namespace Sonarr.Http.Middleware
+namespace Feelarr.Http.Middleware
 {
     public interface ICacheableSpecification
     {

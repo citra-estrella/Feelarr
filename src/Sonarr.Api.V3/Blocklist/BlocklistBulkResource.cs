@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace Sonarr.Api.V3.Blocklist
+namespace Feelarr.Api.V3.Blocklist
 {
     public class BlocklistBulkResource
     {

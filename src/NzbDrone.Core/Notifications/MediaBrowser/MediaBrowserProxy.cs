@@ -31,8 +31,8 @@ namespace NzbDrone.Core.Notifications.Emby
                            {
                                Name = title,
                                Description = message,
-                               ImageUrl = "https://raw.github.com/Sonarr/Sonarr/develop/Logo/64.png"
-                           }.ToJson());
+                ImageUrl = "https://raw.github.com/Feelarr/Feelarr/develop/Logo/64.png"
+            }.ToJson());
 
             try
             {

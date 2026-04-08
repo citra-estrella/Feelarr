@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using NzbDrone.Core.Datastore;
 
-namespace Sonarr.Http
+namespace Feelarr.Http
 {
     public class PagingRequestResource
     {

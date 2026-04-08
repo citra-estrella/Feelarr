@@ -6,7 +6,7 @@ using NLog;
 using NzbDrone.Common.Disk;
 using NzbDrone.Core.Configuration;
 
-namespace Sonarr.Api.V3.Logs
+namespace Feelarr.Api.V3.Logs
 {
     public abstract class LogFileControllerBase : Controller
     {

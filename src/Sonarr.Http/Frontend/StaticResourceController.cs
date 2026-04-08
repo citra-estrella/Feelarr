@@ -6,10 +6,10 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Cors;
 using Microsoft.AspNetCore.Mvc;
 using NLog;
-using Sonarr.Http.Extensions;
-using Sonarr.Http.Frontend.Mappers;
+using Feelarr.Http.Extensions;
+using Feelarr.Http.Frontend.Mappers;
 
-namespace Sonarr.Http.Frontend
+namespace Feelarr.Http.Frontend
 {
     [Authorize(Policy="UI")]
     [ApiController]

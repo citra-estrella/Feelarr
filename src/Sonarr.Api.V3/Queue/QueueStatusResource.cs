@@ -1,6 +1,6 @@
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Queue
+namespace Feelarr.Api.V3.Queue
 {
     public class QueueStatusResource : RestResource
     {

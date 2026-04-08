@@ -6,11 +6,11 @@ using NzbDrone.Core.Datastore;
 using NzbDrone.Core.DecisionEngine.Specifications;
 using NzbDrone.Core.Tv;
 using NzbDrone.SignalR;
-using Sonarr.Api.V3.Episodes;
-using Sonarr.Http;
-using Sonarr.Http.Extensions;
+using Feelarr.Api.V3.Episodes;
+using Feelarr.Http;
+using Feelarr.Http.Extensions;
 
-namespace Sonarr.Api.V3.Wanted
+namespace Feelarr.Api.V3.Wanted
 {
     [V3ApiController("wanted/missing")]
     public class MissingController : EpisodeControllerWithSignalR

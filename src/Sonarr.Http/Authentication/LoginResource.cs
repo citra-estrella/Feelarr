@@ -1,4 +1,4 @@
-﻿namespace Sonarr.Http.Authentication
+﻿namespace Feelarr.Http.Authentication
 {
     public class LoginResource
     {

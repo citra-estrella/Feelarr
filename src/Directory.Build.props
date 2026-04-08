@@ -1,5 +1,5 @@
 <Project>
-  <!-- Common to all Sonarr Projects -->
+  <!-- Common to all Feelarr Projects -->
   <PropertyGroup>
     <AnalysisLevel>6.0-all</AnalysisLevel>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
@@ -8,24 +8,25 @@
 
     <PlatformTarget>AnyCPU</PlatformTarget>
     <TargetLatestRuntimePatch>true</TargetLatestRuntimePatch>
-    <RuntimeIdentifiers>win-x64;win-x86;osx-x64;osx-arm64;linux-x64;linux-musl-x64;linux-arm;linux-arm64;linux-musl-arm64</RuntimeIdentifiers>
+    <RuntimeIdentifiers>
+      win-x64;win-x86;osx-x64;osx-arm64;linux-x64;linux-musl-x64;linux-arm;linux-arm64;linux-musl-arm64</RuntimeIdentifiers>
 
-    <SonarrRootDir>$(MSBuildThisFileDirectory)..\</SonarrRootDir>
+    <FeelarrRootDir>$(MSBuildThisFileDirectory)..\</FeelarrRootDir>
 
     <!-- Specifies the type of output -->
-    <SonarrOutputType>Library</SonarrOutputType>
-    <SonarrOutputType Condition="$(MSBuildProjectName.Contains('.Test'))">Test</SonarrOutputType>
-    <SonarrOutputType Condition="'$(MSBuildProjectName)'=='ServiceInstall'">Exe</SonarrOutputType>
-    <SonarrOutputType Condition="'$(MSBuildProjectName)'=='ServiceUninstall'">Exe</SonarrOutputType>
-    <SonarrOutputType Condition="'$(MSBuildProjectName)'=='Sonarr'">Exe</SonarrOutputType>
-    <SonarrOutputType Condition="'$(MSBuildProjectName)'=='Sonarr.Console'">Exe</SonarrOutputType>
-    <SonarrOutputType Condition="'$(MSBuildProjectName)'=='Sonarr.Update'">Update</SonarrOutputType>
+    <FeelarrOutputType>Library</FeelarrOutputType>
+    <FeelarrOutputType Condition="$(MSBuildProjectName.Contains('.Test'))">Test</FeelarrOutputType>
+    <FeelarrOutputType Condition="'$(MSBuildProjectName)'=='ServiceInstall'">Exe</FeelarrOutputType>
+    <FeelarrOutputType Condition="'$(MSBuildProjectName)'=='ServiceUninstall'">Exe</FeelarrOutputType>
+    <FeelarrOutputType Condition="'$(MSBuildProjectName)'=='Feelarr'">Exe</FeelarrOutputType>
+    <FeelarrOutputType Condition="'$(MSBuildProjectName)'=='Feelarr.Console'">Exe</FeelarrOutputType>
+    <FeelarrOutputType Condition="'$(MSBuildProjectName)'=='Feelarr.Update'">Update</FeelarrOutputType>
 
     <!-- Specifies whether it's one of our own libraries -->
-    <SonarrProject>false</SonarrProject>
-    <SonarrProject Condition="$(MSBuildProjectName.StartsWith('Sonarr'))">true</SonarrProject>
-    <SonarrProject Condition="$(MSBuildProjectName.StartsWith('ServiceInstall'))">true</SonarrProject>
-    <SonarrProject Condition="$(MSBuildProjectName.StartsWith('ServiceUninstall'))">true</SonarrProject>
+    <FeelarrProject>false</FeelarrProject>
+    <FeelarrProject Condition="$(MSBuildProjectName.StartsWith('Feelarr'))">true</FeelarrProject>
+    <FeelarrProject Condition="$(MSBuildProjectName.StartsWith('ServiceInstall'))">true</FeelarrProject>
+    <FeelarrProject Condition="$(MSBuildProjectName.StartsWith('ServiceUninstall'))">true</FeelarrProject>
 
     <!-- A test project gets the test sdk packages automatically added -->
     <TestProject>false</TestProject>
@@ -42,14 +43,15 @@
   <PropertyGroup>
     <Configuration Condition="'$(Configuration)'==''">Release</Configuration>
     <!-- Centralize intermediate and default outputs -->
-    <BaseIntermediateOutputPath>$(SonarrRootDir)_temp\obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
-    <IntermediateOutputPath>$(SonarrRootDir)_temp\obj\$(MSBuildProjectName)\$(Configuration)\</IntermediateOutputPath>
-    <OutputPath>$(SonarrRootDir)_temp\bin\$(Configuration)\$(MSBuildProjectName)\</OutputPath>
+    <BaseIntermediateOutputPath>$(FeelarrRootDir)_temp\obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+    <IntermediateOutputPath>$(FeelarrRootDir)_temp\obj\$(MSBuildProjectName)\$(Configuration)\</IntermediateOutputPath>
+    <OutputPath>$(FeelarrRootDir)_temp\bin\$(Configuration)\$(MSBuildProjectName)\</OutputPath>
 
     <!-- Output to _output and _tests respectively -->
-    <OutputPath Condition="'$(SonarrProject)'=='true'">$(SonarrRootDir)_output\</OutputPath>
-    <OutputPath Condition="'$(SonarrOutputType)'=='Test'">$(SonarrRootDir)_tests\</OutputPath>
-    <OutputPath Condition="'$(SonarrOutputType)'=='Update'">$(SonarrRootDir)_output\Sonarr.Update\</OutputPath>
+    <OutputPath Condition="'$(FeelarrProject)'=='true'">$(FeelarrRootDir)_output\</OutputPath>
+    <OutputPath Condition="'$(FeelarrOutputType)'=='Test'">$(FeelarrRootDir)_tests\</OutputPath>
+    <OutputPath Condition="'$(FeelarrOutputType)'=='Update'">
+      $(FeelarrRootDir)_output\Feelarr.Update\</OutputPath>
 
     <!-- Paths relative to project file for better readability -->
     <EnableBaseIntermediateOutputPathMismatchWarning>false</EnableBaseIntermediateOutputPathMismatchWarning>
@@ -59,17 +61,17 @@
 
     <DebugSymbols>true</DebugSymbols>
   </PropertyGroup>
-  
+
   <!-- Test projects need bindingRedirects -->
-  <PropertyGroup Condition="'$(SonarrOutputType)'=='Test'">
+  <PropertyGroup Condition="'$(FeelarrOutputType)'=='Test'">
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
     <SelfContained>false</SelfContained>
   </PropertyGroup>
 
   <!-- Set the Product and Version info for our own projects -->
-  <PropertyGroup Condition="'$(SonarrProject)'=='true'">
-    <Product>Sonarr</Product>
+  <PropertyGroup Condition="'$(FeelarrProject)'=='true'">
+    <Product>Feelarr</Product>
     <Company>feelarr.tv</Company>
     <Copyright>Copyright 2014-$([System.DateTime]::Now.ToString('yyyy')) feelarr.tv (GNU General
       Public v3)</Copyright>
@@ -88,7 +90,7 @@
     <PathMap>$(MSBuildProjectDirectory)=./$(MSBuildProjectName)/</PathMap>
   </PropertyGroup>
   <!-- Set the AssemblyConfiguration attribute for projects -->
-  <ItemGroup Condition="'$(SonarrProject)'=='true'">
+  <ItemGroup Condition="'$(FeelarrProject)'=='true'">
     <AssemblyAttribute Include="System.Reflection.AssemblyConfigurationAttribute">
       <_Parameter1>$(AssemblyConfiguration)</_Parameter1>
     </AssemblyAttribute>
@@ -96,7 +98,8 @@
 
   <PropertyGroup>
     <!-- For now keep the NzbDrone namespace -->
-    <RootNamespace Condition="'$(SonarrProject)'=='true'">$(MSBuildProjectName.Replace('Sonarr','NzbDrone'))</RootNamespace>
+    <RootNamespace Condition="'$(FeelarrProject)'=='true'">
+      $(MSBuildProjectName.Replace('Feelarr','NzbDrone'))</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup Condition="'$(TestProject)'!='true'">
@@ -140,13 +143,13 @@
     <PackageReference Include="coverlet.collector" Version="3.0.4-preview.27.ge7cb7c3b40" />
   </ItemGroup>
 
-  <PropertyGroup Condition="'$(SonarrProject)'=='true' and '$(EnableAnalyzers)'=='false'">
+  <PropertyGroup Condition="'$(FeelarrProject)'=='true' and '$(EnableAnalyzers)'=='false'">
     <!-- FXCop Built into Net5 SDK now as NETAnalyzers, Enabled by default on net5 projects -->
     <EnableNETAnalyzers>false</EnableNETAnalyzers>
   </PropertyGroup>
 
   <!-- Set up stylecop -->
-  <ItemGroup Condition="'$(SonarrProject)'=='true' and '$(EnableAnalyzers)'!='false'">
+  <ItemGroup Condition="'$(FeelarrProject)'=='true' and '$(EnableAnalyzers)'!='false'">
     <!-- StyleCop analysis -->
     <PackageReference Include="StyleCop.Analyzers" Version="1.1.118">
       <PrivateAssets>all</PrivateAssets>

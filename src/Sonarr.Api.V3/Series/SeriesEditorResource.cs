@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using NzbDrone.Core.Tv;
 
-namespace Sonarr.Api.V3.Series
+namespace Feelarr.Api.V3.Series
 {
     public class SeriesEditorResource
     {

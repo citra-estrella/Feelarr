@@ -6,10 +6,10 @@ using NzbDrone.Core.Datastore.Events;
 using NzbDrone.Core.Jobs;
 using NzbDrone.Core.Messaging.Events;
 using NzbDrone.SignalR;
-using Sonarr.Http;
-using Sonarr.Http.REST;
+using Feelarr.Http;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.System.Tasks
+namespace Feelarr.Api.V3.System.Tasks
 {
     [V3ApiController("system/task")]
     public class TaskController : RestControllerWithSignalR<TaskResource, ScheduledTask>, IHandle<CommandExecutedEvent>

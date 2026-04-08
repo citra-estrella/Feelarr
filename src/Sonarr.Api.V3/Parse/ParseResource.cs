@@ -1,12 +1,12 @@
 using System.Collections.Generic;
 using NzbDrone.Core.Languages;
 using NzbDrone.Core.Parser.Model;
-using Sonarr.Api.V3.CustomFormats;
-using Sonarr.Api.V3.Episodes;
-using Sonarr.Api.V3.Series;
-using Sonarr.Http.REST;
+using Feelarr.Api.V3.CustomFormats;
+using Feelarr.Api.V3.Episodes;
+using Feelarr.Api.V3.Series;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Parse
+namespace Feelarr.Api.V3.Parse
 {
     public class ParseResource : RestResource
     {

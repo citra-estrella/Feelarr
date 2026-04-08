@@ -1,7 +1,7 @@
 using Newtonsoft.Json;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Indexers
+namespace Feelarr.Api.V3.Indexers
 {
     public class IndexerFlagResource : RestResource
     {

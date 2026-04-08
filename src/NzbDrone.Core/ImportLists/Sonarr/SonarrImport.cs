@@ -11,17 +11,17 @@ using NzbDrone.Core.Parser.Model;
 using NzbDrone.Core.Tv;
 using NzbDrone.Core.Validation;
 
-namespace NzbDrone.Core.ImportLists.Sonarr
+namespace NzbDrone.Core.ImportLists.Feelarr
 {
-    public class SonarrImport : ImportListBase<SonarrSettings>
+    public class FeelarrImport : ImportListBase<FeelarrSettings>
     {
-        private readonly ISonarrV3Proxy _feelarrV3Proxy;
-        public override string Name => "Sonarr";
+        private readonly IFeelarrV3Proxy _feelarrV3Proxy;
+        public override string Name => "Feelarr";
 
         public override ImportListType ListType => ImportListType.Program;
         public override TimeSpan MinRefreshInterval => TimeSpan.FromMinutes(5);
 
-        public SonarrImport(ISonarrV3Proxy feelarrV3Proxy,
+        public FeelarrImport(IFeelarrV3Proxy feelarrV3Proxy,
                             IImportListStatusService importListStatusService,
                             IConfigService configService,
                             IParsingService parsingService,

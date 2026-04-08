@@ -8,8 +8,8 @@
     <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="6.0.21" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\NzbDrone.Test.Common\Sonarr.Test.Common.csproj" />
-    <ProjectReference Include="..\Sonarr.Api.V3\Sonarr.Api.V3.csproj" />
-    <ProjectReference Include="..\Sonarr.Http\Sonarr.Http.csproj" />
+    <ProjectReference Include="..\NzbDrone.Test.Common\Feelarr.Test.Common.csproj" />
+    <ProjectReference Include="..\Feelarr.Api.V3\Feelarr.Api.V3.csproj" />
+    <ProjectReference Include="..\Feelarr.Http\Feelarr.Http.csproj" />
   </ItemGroup>
 </Project>

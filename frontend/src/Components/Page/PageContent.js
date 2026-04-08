@@ -14,7 +14,7 @@ function PageContent(props) {
 
   return (
     <ErrorBoundary errorComponent={PageContentError}>
-      <DocumentTitle title={title ? `${title} - ${window.Sonarr.instanceName}` : window.Sonarr.instanceName}>
+      <DocumentTitle title={title ? `${title} - ${window.Feelarr.instanceName}` : window.Feelarr.instanceName}>
         <div className={className}>
           {children}
         </div>

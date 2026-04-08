@@ -4,7 +4,7 @@ using NzbDrone.Common.Disk;
 using NzbDrone.Common.EnvironmentInfo;
 using NzbDrone.Core.Configuration;
 
-namespace Sonarr.Http.Frontend.Mappers
+namespace Feelarr.Http.Frontend.Mappers
 {
     public abstract class UrlBaseReplacementResourceMapperBase : StaticResourceMapperBase
     {

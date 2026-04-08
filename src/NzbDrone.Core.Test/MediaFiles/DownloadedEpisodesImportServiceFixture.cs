@@ -452,8 +452,8 @@ namespace NzbDrone.Core.Test.MediaFiles
         {
             GivenValidSeries();
 
-            var path = @"C:\Test\Unsorted\Series.Title.S01E01.abc-Sonarr".AsOsAgnostic();
-            var imported = new List<ImportDecision>();
+                  var path = @"C:\Test\Unsorted\Series.Title.S01E01.abc-Feelarr".AsOsAgnostic();
+                  var imported = new List<ImportDecision>();
 
             Mocker.GetMock<IMakeImportDecision>()
                 .Setup(s => s.GetImportDecisions(It.IsAny<List<string>>(), It.IsAny<Series>(), It.IsAny<DownloadClientItem>(), null, true, true))
@@ -478,8 +478,8 @@ namespace NzbDrone.Core.Test.MediaFiles
         {
             GivenValidSeries();
 
-            var path = @"C:\Test\Unsorted\Series.Title.S01E01.abc-Sonarr".AsOsAgnostic();
-            var imported = new List<ImportDecision>();
+                  var path = @"C:\Test\Unsorted\Series.Title.S01E01.abc-Feelarr".AsOsAgnostic();
+                  var imported = new List<ImportDecision>();
 
             Mocker.GetMock<IMakeImportDecision>()
                 .Setup(s => s.GetImportDecisions(It.IsAny<List<string>>(), It.IsAny<Series>(), It.IsAny<DownloadClientItem>(), null, true, true))

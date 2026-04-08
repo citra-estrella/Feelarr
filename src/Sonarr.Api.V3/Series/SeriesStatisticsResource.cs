@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using NzbDrone.Core.SeriesStats;
 
-namespace Sonarr.Api.V3.Series
+namespace Feelarr.Api.V3.Series
 {
     public class SeriesStatisticsResource
     {

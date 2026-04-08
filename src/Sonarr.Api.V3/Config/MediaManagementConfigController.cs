@@ -3,9 +3,9 @@ using NzbDrone.Common.EnvironmentInfo;
 using NzbDrone.Core.Configuration;
 using NzbDrone.Core.Validation;
 using NzbDrone.Core.Validation.Paths;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.Config
+namespace Feelarr.Api.V3.Config
 {
     [V3ApiController("config/mediamanagement")]
     public class MediaManagementConfigController : ConfigController<MediaManagementConfigResource>

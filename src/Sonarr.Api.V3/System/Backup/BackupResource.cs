@@ -1,8 +1,8 @@
 ﻿using System;
 using NzbDrone.Core.Backup;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.System.Backup
+namespace Feelarr.Api.V3.System.Backup
 {
     public class BackupResource : RestResource
     {

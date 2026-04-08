@@ -39,7 +39,7 @@ class SeriesDetailsPageConnector extends Component {
 
   componentDidUpdate(prevProps) {
     if (!this.props.titleSlug) {
-      this.props.push(`${window.Sonarr.urlBase}/`);
+      this.props.push(`${window.Feelarr.urlBase}/`);
       return;
     }
   }

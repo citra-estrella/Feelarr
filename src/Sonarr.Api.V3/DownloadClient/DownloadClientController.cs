@@ -1,8 +1,8 @@
 using NzbDrone.Core.Download;
 using NzbDrone.SignalR;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.DownloadClient
+namespace Feelarr.Api.V3.DownloadClient
 {
     [V3ApiController]
     public class DownloadClientController : ProviderControllerBase<DownloadClientResource, DownloadClientBulkResource, IDownloadClient, DownloadClientDefinition>

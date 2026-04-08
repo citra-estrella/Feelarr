@@ -1,7 +1,7 @@
 using System.Net;
-using Sonarr.Http.Exceptions;
+using Feelarr.Http.Exceptions;
 
-namespace Sonarr.Http.REST
+namespace Feelarr.Http.REST
 {
     public class UnsupportedMediaTypeException : ApiException
     {

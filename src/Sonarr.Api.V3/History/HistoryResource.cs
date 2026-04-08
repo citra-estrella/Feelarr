@@ -4,12 +4,12 @@ using NzbDrone.Core.CustomFormats;
 using NzbDrone.Core.History;
 using NzbDrone.Core.Languages;
 using NzbDrone.Core.Qualities;
-using Sonarr.Api.V3.CustomFormats;
-using Sonarr.Api.V3.Episodes;
-using Sonarr.Api.V3.Series;
-using Sonarr.Http.REST;
+using Feelarr.Api.V3.CustomFormats;
+using Feelarr.Api.V3.Episodes;
+using Feelarr.Api.V3.Series;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.History
+namespace Feelarr.Api.V3.History
 {
     public class HistoryResource : RestResource
     {

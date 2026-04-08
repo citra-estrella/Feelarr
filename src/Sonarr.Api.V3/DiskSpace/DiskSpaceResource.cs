@@ -1,6 +1,6 @@
-﻿using Sonarr.Http.REST;
+﻿using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.DiskSpace
+namespace Feelarr.Api.V3.DiskSpace
 {
     public class DiskSpaceResource : RestResource
     {

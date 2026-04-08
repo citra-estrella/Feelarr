@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using System.Linq;
 using NzbDrone.Core.Indexers;
 using NzbDrone.Core.Profiles.Delay;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Profiles.Delay
+namespace Feelarr.Api.V3.Profiles.Delay
 {
     public class DelayProfileResource : RestResource
     {

@@ -8,11 +8,11 @@ using NzbDrone.Core.Languages;
 using NzbDrone.Core.Parser.Model;
 using NzbDrone.Core.Qualities;
 using NzbDrone.Core.Tv;
-using Sonarr.Api.V3.CustomFormats;
-using Sonarr.Api.V3.Series;
-using Sonarr.Http.REST;
+using Feelarr.Api.V3.CustomFormats;
+using Feelarr.Api.V3.Series;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Indexers
+namespace Feelarr.Api.V3.Indexers
 {
     public class ReleaseResource : RestResource
     {

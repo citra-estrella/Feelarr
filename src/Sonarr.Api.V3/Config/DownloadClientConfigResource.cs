@@ -1,7 +1,7 @@
 using NzbDrone.Core.Configuration;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Config
+namespace Feelarr.Api.V3.Config
 {
     public class DownloadClientConfigResource : RestResource
     {

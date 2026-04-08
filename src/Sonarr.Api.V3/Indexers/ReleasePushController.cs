@@ -11,9 +11,9 @@ using NzbDrone.Core.Download;
 using NzbDrone.Core.Indexers;
 using NzbDrone.Core.Parser.Model;
 using NzbDrone.Core.Profiles.Qualities;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.Indexers
+namespace Feelarr.Api.V3.Indexers
 {
     [V3ApiController("release/push")]
     public class ReleasePushController : ReleaseControllerBase

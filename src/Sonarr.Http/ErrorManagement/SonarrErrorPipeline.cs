@@ -8,15 +8,15 @@ using NLog;
 using NzbDrone.Common.Serializer;
 using NzbDrone.Core.Datastore;
 using NzbDrone.Core.Exceptions;
-using Sonarr.Http.Exceptions;
+using Feelarr.Http.Exceptions;
 
-namespace Sonarr.Http.ErrorManagement
+namespace Feelarr.Http.ErrorManagement
 {
-    public class SonarrErrorPipeline
+    public class FeelarrErrorPipeline
     {
         private readonly Logger _logger;
 
-        public SonarrErrorPipeline(Logger logger)
+        public FeelarrErrorPipeline(Logger logger)
         {
             _logger = logger;
         }

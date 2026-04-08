@@ -9,9 +9,9 @@ using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Common.Extensions;
 using NzbDrone.Core.Tags;
 using NzbDrone.Core.Tv;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.Calendar
+namespace Feelarr.Api.V3.Calendar
 {
     [V3FeedController("calendar")]
     public class CalendarFeedController : Controller
@@ -27,7 +27,7 @@ namespace Sonarr.Api.V3.Calendar
             _tagService = tagService;
         }
 
-        [HttpGet("Sonarr.ics")]
+        [HttpGet("Feelarr.ics")]
         public IActionResult GetCalendarFeed(int pastDays = 7, int futureDays = 28, string tags = "", bool unmonitored = false, bool premieresOnly = false, bool asAllDay = false)
         {
             var start = DateTime.Today.AddDays(-pastDays);
@@ -43,10 +43,10 @@ namespace Sonarr.Api.V3.Calendar
             var allSeries = _seriesService.GetAllSeries();
             var calendar = new Ical.Net.Calendar
             {
-                ProductId = "-//feelarr.tv//Sonarr//EN"
+                ProductId = "-//feelarr.tv//Feelarr//EN"
             };
 
-            var calendarName = "Sonarr TV Schedule";
+            var calendarName = "Feelarr TV Schedule";
             calendar.AddProperty(new CalendarProperty("NAME", calendarName));
             calendar.AddProperty(new CalendarProperty("X-WR-CALNAME", calendarName));
 

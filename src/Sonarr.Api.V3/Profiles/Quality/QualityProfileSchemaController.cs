@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Core.Profiles.Qualities;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.Profiles.Quality
+namespace Feelarr.Api.V3.Profiles.Quality
 {
     [V3ApiController("qualityprofile/schema")]
     public class QualityProfileSchemaController : Controller

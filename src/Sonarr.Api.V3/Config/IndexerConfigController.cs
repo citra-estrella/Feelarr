@@ -1,9 +1,9 @@
 using FluentValidation;
 using NzbDrone.Core.Configuration;
-using Sonarr.Http;
-using Sonarr.Http.Validation;
+using Feelarr.Http;
+using Feelarr.Http.Validation;
 
-namespace Sonarr.Api.V3.Config
+namespace Feelarr.Api.V3.Config
 {
     [V3ApiController("config/indexer")]
     public class IndexerConfigController : ConfigController<IndexerConfigResource>

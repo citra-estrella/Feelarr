@@ -12,12 +12,12 @@ using NzbDrone.Core.Messaging.Commands;
 using NzbDrone.Core.Messaging.Events;
 using NzbDrone.Core.ProgressMessaging;
 using NzbDrone.SignalR;
-using Sonarr.Http;
-using Sonarr.Http.REST;
-using Sonarr.Http.REST.Attributes;
-using Sonarr.Http.Validation;
+using Feelarr.Http;
+using Feelarr.Http.REST;
+using Feelarr.Http.REST.Attributes;
+using Feelarr.Http.Validation;
 
-namespace Sonarr.Api.V3.Commands
+namespace Feelarr.Api.V3.Commands
 {
     [V3ApiController]
     public class CommandController : RestControllerWithSignalR<CommandResource, CommandModel>, IHandle<CommandUpdatedEvent>

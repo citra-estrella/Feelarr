@@ -1,7 +1,7 @@
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Sonarr.Http.Frontend.Mappers
+namespace Feelarr.Http.Frontend.Mappers
 {
     public interface IMapHttpRequestsToDisk
     {

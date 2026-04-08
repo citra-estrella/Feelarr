@@ -2,11 +2,11 @@ using System.Collections.Generic;
 using NzbDrone.Core.Languages;
 using NzbDrone.Core.Parser.Model;
 using NzbDrone.Core.Qualities;
-using Sonarr.Api.V3.CustomFormats;
-using Sonarr.Api.V3.Episodes;
-using Sonarr.Http.REST;
+using Feelarr.Api.V3.CustomFormats;
+using Feelarr.Api.V3.Episodes;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.ManualImport
+namespace Feelarr.Api.V3.ManualImport
 {
     public class ManualImportReprocessResource : RestResource
     {

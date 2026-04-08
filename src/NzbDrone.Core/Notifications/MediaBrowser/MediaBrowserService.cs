@@ -63,7 +63,7 @@ namespace NzbDrone.Core.Notifications.Emby
             {
                 _logger.Debug("Testing connection to Emby/Jellyfin : {0}", settings.Address);
 
-                Notify(settings, "Test from Sonarr", "Success! MediaBrowser has been successfully configured!");
+                Notify(settings, "Test from Feelarr", "Success! MediaBrowser has been successfully configured!");
             }
             catch (HttpException ex)
             {

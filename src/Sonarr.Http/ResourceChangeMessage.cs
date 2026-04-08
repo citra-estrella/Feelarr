@@ -1,8 +1,8 @@
 using System;
 using NzbDrone.Core.Datastore.Events;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Http
+namespace Feelarr.Http
 {
     public class ResourceChangeMessage<TResource>
         where TResource : RestResource

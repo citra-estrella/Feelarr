@@ -72,9 +72,9 @@ namespace NzbDrone.Core.Notifications.Ntfy
         {
             try
             {
-                const string title = "Sonarr - Test Notification";
+                const string title = "Feelarr - Test Notification";
 
-                const string body = "This is a test message from Sonarr";
+                const string body = "This is a test message from Feelarr";
 
                 SendNotification(title, body, settings);
             }

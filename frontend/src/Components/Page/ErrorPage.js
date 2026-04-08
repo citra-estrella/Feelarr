@@ -17,7 +17,7 @@ function ErrorPage(props) {
     systemStatusError
   } = props;
 
-  let errorMessage = translate('FailedToLoadSonarr');
+  let errorMessage = translate('FailedToLoadFeelarr');
 
   if (!isLocalStorageSupported) {
     errorMessage = translate('LocalStorageIsNotSupported');

@@ -1,7 +1,7 @@
 ﻿using System;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.System.Tasks
+namespace Feelarr.Api.V3.System.Tasks
 {
     public class TaskResource : RestResource
     {

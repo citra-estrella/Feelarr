@@ -3,13 +3,13 @@
     <OutputType>Exe</OutputType>
     <TargetFrameworks>net6.0</TargetFrameworks>
 
-    <ApplicationIcon>..\NzbDrone.Host\Sonarr.ico</ApplicationIcon>
+    <ApplicationIcon>..\NzbDrone.Host\Feelarr.ico</ApplicationIcon>
   </PropertyGroup>
   <PropertyGroup Condition="!$(RuntimeIdentifier.StartsWith('win'))">
-    <AssemblyName>Sonarr</AssemblyName>
+    <AssemblyName>Feelarr</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\NzbDrone.Host\Sonarr.Host.csproj" />
-    <ProjectReference Include="..\Sonarr.RuntimePatches\Sonarr.RuntimePatches.csproj" />
+    <ProjectReference Include="..\NzbDrone.Host\Feelarr.Host.csproj" />
+    <ProjectReference Include="..\Feelarr.RuntimePatches\Feelarr.RuntimePatches.csproj" />
   </ItemGroup>
 </Project>

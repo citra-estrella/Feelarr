@@ -36,7 +36,7 @@ export const defaultState = {
   messages: {
     items: []
   },
-  version: window.Sonarr.version,
+  version: window.Feelarr.version,
   isUpdated: false,
   isConnected: true,
   isReconnecting: false,

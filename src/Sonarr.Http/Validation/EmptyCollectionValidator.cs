@@ -2,7 +2,7 @@
 using FluentValidation.Validators;
 using NzbDrone.Common.Extensions;
 
-namespace Sonarr.Http.Validation
+namespace Feelarr.Http.Validation
 {
     public class EmptyCollectionValidator<T> : PropertyValidator
     {

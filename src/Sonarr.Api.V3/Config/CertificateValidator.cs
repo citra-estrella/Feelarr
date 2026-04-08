@@ -5,7 +5,7 @@ using FluentValidation.Validators;
 using NLog;
 using NzbDrone.Common.Instrumentation;
 
-namespace Sonarr.Api.V3.Config
+namespace Feelarr.Api.V3.Config
 {
     public static class CertificateValidation
     {

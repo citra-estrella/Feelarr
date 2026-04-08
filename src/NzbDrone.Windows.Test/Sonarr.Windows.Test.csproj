@@ -6,8 +6,8 @@
     <PackageReference Include="GitHubActionsTestLogger" Version="2.3.3" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\NzbDrone.Common.Test\Sonarr.Common.Test.csproj" />
-    <ProjectReference Include="..\NzbDrone.Test.Common\Sonarr.Test.Common.csproj" />
-    <ProjectReference Include="..\NzbDrone.Windows\Sonarr.Windows.csproj" />
+    <ProjectReference Include="..\NzbDrone.Common.Test\Feelarr.Common.Test.csproj" />
+    <ProjectReference Include="..\NzbDrone.Test.Common\Feelarr.Test.Common.csproj" />
+    <ProjectReference Include="..\NzbDrone.Windows\Feelarr.Windows.csproj" />
   </ItemGroup>
 </Project>

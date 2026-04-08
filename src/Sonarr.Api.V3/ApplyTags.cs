@@ -1,4 +1,4 @@
-namespace Sonarr.Api.V3
+namespace Feelarr.Api.V3
 {
     public enum ApplyTags
     {

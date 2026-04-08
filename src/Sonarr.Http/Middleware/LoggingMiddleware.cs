@@ -5,10 +5,10 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using NLog;
 using NzbDrone.Common.Extensions;
-using Sonarr.Http.ErrorManagement;
-using Sonarr.Http.Extensions;
+using Feelarr.Http.ErrorManagement;
+using Feelarr.Http.Extensions;
 
-namespace Sonarr.Http.Middleware
+namespace Feelarr.Http.Middleware
 {
     public class LoggingMiddleware
     {
@@ -16,11 +16,11 @@ namespace Sonarr.Http.Middleware
         private static readonly Logger _loggerApi = LogManager.GetLogger("Api");
         private static int _requestSequenceID;
 
-        private readonly SonarrErrorPipeline _errorHandler;
+        private readonly FeelarrErrorPipeline _errorHandler;
         private readonly RequestDelegate _next;
 
         public LoggingMiddleware(RequestDelegate next,
-            SonarrErrorPipeline errorHandler)
+            FeelarrErrorPipeline errorHandler)
         {
             _next = next;
             _errorHandler = errorHandler;

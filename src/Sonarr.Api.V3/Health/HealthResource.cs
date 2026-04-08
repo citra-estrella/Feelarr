@@ -2,9 +2,9 @@
 using System.Linq;
 using NzbDrone.Common.Http;
 using NzbDrone.Core.HealthCheck;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Health
+namespace Feelarr.Api.V3.Health
 {
     public class HealthResource : RestResource
     {

@@ -138,7 +138,7 @@ namespace NzbDrone.Test.Common.AutoMoq
 
             LoadPlatformLibrary();
 
-            AssemblyLoader.RegisterNativeResolver(new[] { "System.Data.SQLite", "Sonarr.Core" });
+            AssemblyLoader.RegisterNativeResolver(new[] { "System.Data.SQLite", "Feelarr.Core" });
         }
 
         private Mock<T> TheRegisteredMockForThisType<T>(Type type)
@@ -168,11 +168,11 @@ namespace NzbDrone.Test.Common.AutoMoq
 
         private void LoadPlatformLibrary()
         {
-            var assemblyName = "Sonarr.Windows";
+            var assemblyName = "Feelarr.Windows";
 
             if (OsInfo.IsNotWindows)
             {
-                assemblyName = "Sonarr.Mono";
+                assemblyName = "Feelarr.Mono";
             }
 
             if (!File.Exists(assemblyName + ".dll"))

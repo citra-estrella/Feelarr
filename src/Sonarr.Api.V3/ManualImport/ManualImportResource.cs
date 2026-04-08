@@ -7,12 +7,12 @@ using NzbDrone.Core.MediaFiles.EpisodeImport;
 using NzbDrone.Core.MediaFiles.EpisodeImport.Manual;
 using NzbDrone.Core.Parser.Model;
 using NzbDrone.Core.Qualities;
-using Sonarr.Api.V3.CustomFormats;
-using Sonarr.Api.V3.Episodes;
-using Sonarr.Api.V3.Series;
-using Sonarr.Http.REST;
+using Feelarr.Api.V3.CustomFormats;
+using Feelarr.Api.V3.Episodes;
+using Feelarr.Api.V3.Series;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.ManualImport
+namespace Feelarr.Api.V3.ManualImport
 {
     public class ManualImportResource : RestResource
     {

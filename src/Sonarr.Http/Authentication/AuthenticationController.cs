@@ -8,7 +8,7 @@ using NzbDrone.Common.Extensions;
 using NzbDrone.Core.Authentication;
 using NzbDrone.Core.Configuration;
 
-namespace Sonarr.Http.Authentication
+namespace Feelarr.Http.Authentication
 {
     [AllowAnonymous]
     [ApiController]

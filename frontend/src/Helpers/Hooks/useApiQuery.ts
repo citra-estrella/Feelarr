@@ -7,7 +7,7 @@ interface QueryOptions {
 }
 
 const absUrlRegex = /^(https?:)?\/\//i;
-const apiRoot = window.Sonarr.apiRoot;
+const apiRoot = window.Feelarr.apiRoot;
 
 function isAbsolute(url: string) {
   return absUrlRegex.test(url);
@@ -32,7 +32,7 @@ function useApiQuery<T>(options: QueryOptions) {
       url: getUrl(url),
       headers: {
         ...headers,
-        'X-Api-Key': window.Sonarr.apiKey,
+        'X-Api-Key': window.Feelarr.apiKey,
       },
     };
   }, [url, headers]);

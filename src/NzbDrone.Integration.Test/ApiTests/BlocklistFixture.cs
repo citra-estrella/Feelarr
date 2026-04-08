@@ -1,7 +1,7 @@
 ﻿using FluentAssertions;
 using NUnit.Framework;
-using Sonarr.Api.V3.Blocklist;
-using Sonarr.Api.V3.Series;
+using Feelarr.Api.V3.Blocklist;
+using Feelarr.Api.V3.Series;
 
 namespace NzbDrone.Integration.Test.ApiTests
 {

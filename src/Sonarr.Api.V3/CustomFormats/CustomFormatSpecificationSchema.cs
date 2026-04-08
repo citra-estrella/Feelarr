@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using NzbDrone.Core.CustomFormats;
-using Sonarr.Http.ClientSchema;
-using Sonarr.Http.REST;
+using Feelarr.Http.ClientSchema;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.CustomFormats
+namespace Feelarr.Api.V3.CustomFormats
 {
     public class CustomFormatSpecificationSchema : RestResource
     {

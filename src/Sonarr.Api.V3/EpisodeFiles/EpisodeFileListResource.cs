@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using NzbDrone.Core.Languages;
 using NzbDrone.Core.Qualities;
 
-namespace Sonarr.Api.V3.EpisodeFiles
+namespace Feelarr.Api.V3.EpisodeFiles
 {
     public class EpisodeFileListResource
     {

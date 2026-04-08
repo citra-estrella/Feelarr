@@ -1,9 +1,9 @@
 using System.Linq;
 using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Core.Tv;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.SeasonPass
+namespace Feelarr.Api.V3.SeasonPass
 {
     [V3ApiController]
     public class SeasonPassController : Controller

@@ -2,9 +2,9 @@ using Microsoft.AspNetCore.Http;
 using NLog;
 using NzbDrone.Core.Authentication;
 using NzbDrone.Core.Configuration;
-using Sonarr.Http.Extensions;
+using Feelarr.Http.Extensions;
 
-namespace Sonarr.Http.Authentication
+namespace Feelarr.Http.Authentication
 {
     public interface IAuthenticationService
     {

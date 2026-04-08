@@ -5,7 +5,7 @@
       <DataCollector friendlyName="XPlat code coverage">
         <Configuration>
           <Format>opencover</Format>
-          <Exclude>[Sonarr.*.Test]*,[Sonarr.Test.*]*,[Sonarr.Api*]*</Exclude>
+          <Exclude>[Feelarr.*.Test]*,[Feelarr.Test.*]*,[Feelarr.Api*]*</Exclude>
         </Configuration>
       </DataCollector>
     </DataCollectors>

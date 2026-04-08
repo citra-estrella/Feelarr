@@ -12,12 +12,12 @@ using NzbDrone.Core.Parser;
 using NzbDrone.Core.Parser.Model;
 using NzbDrone.Core.Tv;
 using NzbDrone.SignalR;
-using Sonarr.Http;
-using Sonarr.Http.REST;
-using Sonarr.Http.REST.Attributes;
-using BadRequestException = Sonarr.Http.REST.BadRequestException;
+using Feelarr.Http;
+using Feelarr.Http.REST;
+using Feelarr.Http.REST.Attributes;
+using BadRequestException = Feelarr.Http.REST.BadRequestException;
 
-namespace Sonarr.Api.V3.EpisodeFiles
+namespace Feelarr.Api.V3.EpisodeFiles
 {
     [V3ApiController]
     public class EpisodeFileController : RestControllerWithSignalR<EpisodeFileResource, EpisodeFile>,

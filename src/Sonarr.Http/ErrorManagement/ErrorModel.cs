@@ -2,9 +2,9 @@
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using NzbDrone.Common.Serializer;
-using Sonarr.Http.Exceptions;
+using Feelarr.Http.Exceptions;
 
-namespace Sonarr.Http.ErrorManagement
+namespace Feelarr.Http.ErrorManagement
 {
     public class ErrorModel
     {

@@ -4,12 +4,12 @@ using Microsoft.AspNetCore.Mvc;
 using NzbDrone.Core.RootFolders;
 using NzbDrone.Core.Validation.Paths;
 using NzbDrone.SignalR;
-using Sonarr.Http;
-using Sonarr.Http.Extensions;
-using Sonarr.Http.REST;
-using Sonarr.Http.REST.Attributes;
+using Feelarr.Http;
+using Feelarr.Http.Extensions;
+using Feelarr.Http.REST;
+using Feelarr.Http.REST.Attributes;
 
-namespace Sonarr.Api.V3.RootFolders
+namespace Feelarr.Api.V3.RootFolders
 {
     [V3ApiController]
     public class RootFolderController : RestControllerWithSignalR<RootFolderResource, RootFolder>

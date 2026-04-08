@@ -7,10 +7,10 @@ using NzbDrone.Core.Download.Pending;
 using NzbDrone.Core.Messaging.Events;
 using NzbDrone.Core.Queue;
 using NzbDrone.SignalR;
-using Sonarr.Http;
-using Sonarr.Http.REST;
+using Feelarr.Http;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Queue
+namespace Feelarr.Api.V3.Queue
 {
     [V3ApiController("queue/details")]
     public class QueueDetailsController : RestControllerWithSignalR<QueueResource, NzbDrone.Core.Queue.Queue>,

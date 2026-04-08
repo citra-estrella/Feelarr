@@ -65,11 +65,11 @@ function createMapStateToProps() {
 function createMapDispatchToProps(dispatch, props) {
   return {
     onGoToSeries(titleSlug) {
-      dispatch(push(`${window.Sonarr.urlBase}/series/${titleSlug}`));
+      dispatch(push(`${window.Feelarr.urlBase}/series/${titleSlug}`));
     },
 
     onGoToAddNewSeries(query) {
-      dispatch(push(`${window.Sonarr.urlBase}/add/new?term=${encodeURIComponent(query)}`));
+      dispatch(push(`${window.Feelarr.urlBase}/add/new?term=${encodeURIComponent(query)}`));
     }
   };
 }

@@ -6,11 +6,11 @@ using NzbDrone.Core.Blocklisting;
 using NzbDrone.Core.CustomFormats;
 using NzbDrone.Core.Datastore;
 using NzbDrone.Core.Indexers;
-using Sonarr.Http;
-using Sonarr.Http.Extensions;
-using Sonarr.Http.REST.Attributes;
+using Feelarr.Http;
+using Feelarr.Http.Extensions;
+using Feelarr.Http.REST.Attributes;
 
-namespace Sonarr.Api.V3.Blocklist
+namespace Feelarr.Api.V3.Blocklist
 {
     [V3ApiController]
     public class BlocklistController : Controller

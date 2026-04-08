@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using NzbDrone.Core.AutoTagging.Specifications;
-using Sonarr.Http.ClientSchema;
-using Sonarr.Http.REST;
+using Feelarr.Http.ClientSchema;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.AutoTagging
+namespace Feelarr.Api.V3.AutoTagging
 {
     public class AutoTaggingSpecificationSchema : RestResource
     {

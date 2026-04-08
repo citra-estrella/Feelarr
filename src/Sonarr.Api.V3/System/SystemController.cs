@@ -8,10 +8,10 @@ using NzbDrone.Common.Extensions;
 using NzbDrone.Core.Configuration;
 using NzbDrone.Core.Datastore;
 using NzbDrone.Core.Lifecycle;
-using Sonarr.Http;
-using Sonarr.Http.Validation;
+using Feelarr.Http;
+using Feelarr.Http.Validation;
 
-namespace Sonarr.Api.V3.System
+namespace Feelarr.Api.V3.System
 {
     [V3ApiController]
     public class SystemController : Controller

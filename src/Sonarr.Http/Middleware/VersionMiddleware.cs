@@ -1,9 +1,9 @@
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using NzbDrone.Common.EnvironmentInfo;
-using Sonarr.Http.Extensions;
+using Feelarr.Http.Extensions;
 
-namespace Sonarr.Http.Middleware
+namespace Feelarr.Http.Middleware
 {
     public class VersionMiddleware
     {

@@ -8,57 +8,57 @@ using NzbDrone.Common.Extensions;
 using NzbDrone.Common.Http;
 using NzbDrone.Core.Localization;
 
-namespace NzbDrone.Core.ImportLists.Sonarr
+namespace NzbDrone.Core.ImportLists.Feelarr
 {
-    public interface ISonarrV3Proxy
+    public interface IFeelarrV3Proxy
     {
-        List<SonarrSeries> GetSeries(SonarrSettings settings);
-        List<SonarrProfile> GetQualityProfiles(SonarrSettings settings);
-        List<SonarrProfile> GetLanguageProfiles(SonarrSettings settings);
-        List<SonarrRootFolder> GetRootFolders(SonarrSettings settings);
-        List<SonarrTag> GetTags(SonarrSettings settings);
-        ValidationFailure Test(SonarrSettings settings);
+        List<FeelarrSeries> GetSeries(FeelarrSettings settings);
+        List<FeelarrProfile> GetQualityProfiles(FeelarrSettings settings);
+        List<FeelarrProfile> GetLanguageProfiles(FeelarrSettings settings);
+        List<FeelarrRootFolder> GetRootFolders(FeelarrSettings settings);
+        List<FeelarrTag> GetTags(FeelarrSettings settings);
+        ValidationFailure Test(FeelarrSettings settings);
     }
 
-    public class SonarrV3Proxy : ISonarrV3Proxy
+    public class FeelarrV3Proxy : IFeelarrV3Proxy
     {
         private readonly IHttpClient _httpClient;
         private readonly Logger _logger;
         private readonly ILocalizationService _localizationService;
 
-        public SonarrV3Proxy(IHttpClient httpClient, ILocalizationService localizationService, Logger logger)
+        public FeelarrV3Proxy(IHttpClient httpClient, ILocalizationService localizationService, Logger logger)
         {
             _httpClient = httpClient;
             _localizationService = localizationService;
             _logger = logger;
         }
 
-        public List<SonarrSeries> GetSeries(SonarrSettings settings)
+        public List<FeelarrSeries> GetSeries(FeelarrSettings settings)
         {
-            return Execute<SonarrSeries>("/api/v3/series", settings);
+            return Execute<FeelarrSeries>("/api/v3/series", settings);
         }
 
-        public List<SonarrProfile> GetQualityProfiles(SonarrSettings settings)
+        public List<FeelarrProfile> GetQualityProfiles(FeelarrSettings settings)
         {
-            return Execute<SonarrProfile>("/api/v3/qualityprofile", settings);
+            return Execute<FeelarrProfile>("/api/v3/qualityprofile", settings);
         }
 
-        public List<SonarrProfile> GetLanguageProfiles(SonarrSettings settings)
+        public List<FeelarrProfile> GetLanguageProfiles(FeelarrSettings settings)
         {
-            return Execute<SonarrProfile>("/api/v3/languageprofile", settings);
+            return Execute<FeelarrProfile>("/api/v3/languageprofile", settings);
         }
 
-        public List<SonarrRootFolder> GetRootFolders(SonarrSettings settings)
+        public List<FeelarrRootFolder> GetRootFolders(FeelarrSettings settings)
         {
-            return Execute<SonarrRootFolder>("api/v3/rootfolder", settings);
+            return Execute<FeelarrRootFolder>("api/v3/rootfolder", settings);
         }
 
-        public List<SonarrTag> GetTags(SonarrSettings settings)
+        public List<FeelarrTag> GetTags(FeelarrSettings settings)
         {
-            return Execute<SonarrTag>("/api/v3/tag", settings);
+            return Execute<FeelarrTag>("/api/v3/tag", settings);
         }
 
-        public ValidationFailure Test(SonarrSettings settings)
+        public ValidationFailure Test(FeelarrSettings settings)
         {
             try
             {
@@ -74,8 +74,8 @@ namespace NzbDrone.Core.ImportLists.Sonarr
 
                 if (ex.Response.HasHttpRedirect)
                 {
-                    _logger.Error(ex, "Sonarr returned redirect and is invalid");
-                    return new ValidationFailure("BaseUrl", _localizationService.GetLocalizedString("ImportListsSonarrValidationInvalidUrl"));
+                    _logger.Error(ex, "Feelarr returned redirect and is invalid");
+                    return new ValidationFailure("BaseUrl", _localizationService.GetLocalizedString("ImportListsFeelarrValidationInvalidUrl"));
                 }
 
                 _logger.Error(ex, "Unable to connect to import list.");
@@ -90,7 +90,7 @@ namespace NzbDrone.Core.ImportLists.Sonarr
             return null;
         }
 
-        private List<TResource> Execute<TResource>(string resource, SonarrSettings settings)
+        private List<TResource> Execute<TResource>(string resource, FeelarrSettings settings)
         {
             if (settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace())
             {

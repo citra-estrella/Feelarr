@@ -8,7 +8,7 @@ function TheTvdb(props) {
     <div className={styles.container}>
       <img
         className={styles.image}
-        src={`${window.Sonarr.urlBase}/Content/Images/thetvdb.png`}
+        src={`${window.Feelarr.urlBase}/Content/Images/thetvdb.png`}
       />
 
       <div className={styles.info}>

@@ -8,11 +8,11 @@ using NzbDrone.Core.MediaFiles.Events;
 using NzbDrone.Core.Messaging.Events;
 using NzbDrone.Core.Tv;
 using NzbDrone.SignalR;
-using Sonarr.Api.V3.EpisodeFiles;
-using Sonarr.Api.V3.Series;
-using Sonarr.Http.REST;
+using Feelarr.Api.V3.EpisodeFiles;
+using Feelarr.Api.V3.Series;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Episodes
+namespace Feelarr.Api.V3.Episodes
 {
     public abstract class EpisodeControllerWithSignalR : RestControllerWithSignalR<EpisodeResource, Episode>,
                                                          IHandle<EpisodeGrabbedEvent>,

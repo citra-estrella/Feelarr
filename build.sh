@@ -20,11 +20,11 @@ ProgressEnd()
 
 UpdateVersionNumber()
 {
-    if [ "$SONARR_VERSION" != "" ]; then
-        echo "Updating version info to: $SONARR_VERSION"
-        sed -i'' -e "s/<AssemblyVersion>[0-9.*]\+<\/AssemblyVersion>/<AssemblyVersion>$SONARR_VERSION<\/AssemblyVersion>/g" src/Directory.Build.props
+    if [ "$FEELARR_VERSION" != "" ]; then
+        echo "Updating version info to: $FEELARR_VERSION"
+        sed -i'' -e "s/<AssemblyVersion>[0-9.*]\+<\/AssemblyVersion>/<AssemblyVersion>$FEELARR_VERSION<\/AssemblyVersion>/g" src/Directory.Build.props
         sed -i'' -e "s/<AssemblyConfiguration>[\$()A-Za-z-]\+<\/AssemblyConfiguration>/<AssemblyConfiguration>${BRANCH}<\/AssemblyConfiguration>/g" src/Directory.Build.props
-        sed -i'' -e "s/<string>10.0.0.0<\/string>/<string>$SONARR_VERSION<\/string>/g" distribution/macOS/Sonarr.app/Contents/Info.plist
+        sed -i'' -e "s/<string>10.0.0.0<\/string>/<string>$FEELARR_VERSION<\/string>/g" distribution/macOS/Feelarr.app/Contents/Info.plist
     fi
 }
 
@@ -64,7 +64,7 @@ Build()
     rm -rf $outputFolder
     rm -rf $testPackageFolder
 
-    slnFile=src/Sonarr.sln
+    slnFile=src/Feelarr.sln
 
     if [ $os = "windows" ]; then
         platform=Windows
@@ -108,7 +108,7 @@ PackageFiles()
     rm -rf $folder
     mkdir -p $folder
     cp -r $outputFolder/$framework/$runtime/publish/* $folder
-    cp -r $outputFolder/Sonarr.Update/$framework/$runtime/publish $folder/Sonarr.Update
+    cp -r $outputFolder/Feelarr.Update/$framework/$runtime/publish $folder/Feelarr.Update
     
     if [ "$FRONTEND" = "YES" ];
     then
@@ -126,7 +126,7 @@ PackageLinux()
 
     ProgressStart "Creating $runtime Package for $framework"
 
-    local folder=$artifactsFolder/$runtime/$framework/Sonarr
+    local folder=$artifactsFolder/$runtime/$framework/Feelarr
 
     PackageFiles "$folder" "$framework" "$runtime"
 
@@ -134,14 +134,14 @@ PackageLinux()
     rm -f $folder/ServiceUninstall.*
     rm -f $folder/ServiceInstall.*
 
-    echo "Removing Sonarr.Windows"
-    rm $folder/Sonarr.Windows.*
+    echo "Removing Feelarr.Windows"
+    rm $folder/Feelarr.Windows.*
 
-    echo "Adding Sonarr.Mono to UpdatePackage"
-    cp $folder/Sonarr.Mono.* $folder/Sonarr.Update
+    echo "Adding Feelarr.Mono to UpdatePackage"
+    cp $folder/Feelarr.Mono.* $folder/Feelarr.Update
     if [ "$framework" = "$framework" ]; then
-        cp $folder/Mono.Posix.NETStandard.* $folder/Sonarr.Update
-        cp $folder/libMonoPosixHelper.* $folder/Sonarr.Update
+        cp $folder/Mono.Posix.NETStandard.* $folder/Feelarr.Update
+        cp $folder/libMonoPosixHelper.* $folder/Feelarr.Update
     fi
 
     ProgressEnd "Creating $runtime Package for $framework"
@@ -154,7 +154,7 @@ PackageMacOS()
 
     ProgressStart "Creating $runtime Package for $framework"
 
-    local folder=$artifactsFolder/$runtime/$framework/Sonarr
+    local folder=$artifactsFolder/$runtime/$framework/Feelarr
 
     PackageFiles "$folder" "$framework" "$runtime"
 
@@ -162,14 +162,14 @@ PackageMacOS()
     rm -f $folder/ServiceUninstall.*
     rm -f $folder/ServiceInstall.*
 
-    echo "Removing Sonarr.Windows"
-    rm $folder/Sonarr.Windows.*
+    echo "Removing Feelarr.Windows"
+    rm $folder/Feelarr.Windows.*
 
-    echo "Adding Sonarr.Mono to UpdatePackage"
-    cp $folder/Sonarr.Mono.* $folder/Sonarr.Update
+    echo "Adding Feelarr.Mono to UpdatePackage"
+    cp $folder/Feelarr.Mono.* $folder/Feelarr.Update
     if [ "$framework" = "$framework" ]; then
-        cp $folder/Mono.Posix.NETStandard.* $folder/Sonarr.Update
-        cp $folder/libMonoPosixHelper.* $folder/Sonarr.Update
+        cp $folder/Mono.Posix.NETStandard.* $folder/Feelarr.Update
+        cp $folder/libMonoPosixHelper.* $folder/Feelarr.Update
     fi
 
     ProgressEnd "Creating $runtime Package for $framework"
@@ -186,14 +186,14 @@ PackageMacOSApp()
 
     rm -rf $folder
     mkdir -p $folder
-    cp -r distribution/macOS/Sonarr.app $folder
-    mkdir -p $folder/Sonarr.app/Contents/MacOS
+    cp -r distribution/macOS/Feelarr.app $folder
+    mkdir -p $folder/Feelarr.app/Contents/MacOS
 
     echo "Copying Binaries"
-    cp -r $artifactsFolder/$runtime/$framework/Sonarr/* $folder/Sonarr.app/Contents/MacOS
+    cp -r $artifactsFolder/$runtime/$framework/Feelarr/* $folder/Feelarr.app/Contents/MacOS
 
     echo "Removing Update Folder"
-    rm -r $folder/Sonarr.app/Contents/MacOS/Sonarr.Update
+    rm -r $folder/Feelarr.app/Contents/MacOS/Feelarr.Update
 
     ProgressEnd "Creating $runtime App Package for $framework"
 }
@@ -205,18 +205,18 @@ PackageWindows()
 
     ProgressStart "Creating Windows Package for $framework"
 
-    local folder=$artifactsFolder/$runtime/$framework/Sonarr
+    local folder=$artifactsFolder/$runtime/$framework/Feelarr
 
     PackageFiles "$folder" "$framework" "$runtime"
     cp -r $outputFolder/$framework-windows/$runtime/publish/* $folder
 
-    echo "Removing Sonarr.Mono"
-    rm -f $folder/Sonarr.Mono.*
+    echo "Removing Feelarr.Mono"
+    rm -f $folder/Feelarr.Mono.*
     rm -f $folder/Mono.Posix.NETStandard.*
     rm -f $folder/libMonoPosixHelper.*
 
-    echo "Adding Sonarr.Windows to UpdatePackage"
-    cp $folder/Sonarr.Windows.* $folder/Sonarr.Update
+    echo "Adding Feelarr.Windows to UpdatePackage"
+    cp $folder/Feelarr.Windows.* $folder/Feelarr.Update
 
     ProgressEnd "Creating Windows Package for $framework"
 }
@@ -283,7 +283,7 @@ UploadArtifacts()
     do
         local runtime=$(basename "$dir")
 
-        echo "##teamcity[publishArtifacts '$artifactsFolder/$runtime/$framework/** => Sonarr.$BRANCH.$SONARR_VERSION.$runtime.zip']"
+        echo "##teamcity[publishArtifacts '$artifactsFolder/$runtime/$framework/** => Feelarr.$BRANCH.$FEELARR_VERSION.$runtime.zip']"
     done
 
     # Debian Package / Windows installer / macOS app

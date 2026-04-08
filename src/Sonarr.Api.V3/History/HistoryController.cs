@@ -9,12 +9,12 @@ using NzbDrone.Core.DecisionEngine.Specifications;
 using NzbDrone.Core.Download;
 using NzbDrone.Core.History;
 using NzbDrone.Core.Tv;
-using Sonarr.Api.V3.Episodes;
-using Sonarr.Api.V3.Series;
-using Sonarr.Http;
-using Sonarr.Http.Extensions;
+using Feelarr.Api.V3.Episodes;
+using Feelarr.Api.V3.Series;
+using Feelarr.Http;
+using Feelarr.Http.Extensions;
 
-namespace Sonarr.Api.V3.History
+namespace Feelarr.Api.V3.History
 {
     [V3ApiController]
     public class HistoryController : Controller

@@ -8,10 +8,10 @@ using NzbDrone.Core.DecisionEngine.Specifications;
 using NzbDrone.Core.Tags;
 using NzbDrone.Core.Tv;
 using NzbDrone.SignalR;
-using Sonarr.Api.V3.Episodes;
-using Sonarr.Http;
+using Feelarr.Api.V3.Episodes;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.Calendar
+namespace Feelarr.Api.V3.Calendar
 {
     [V3ApiController]
     public class CalendarController : EpisodeControllerWithSignalR

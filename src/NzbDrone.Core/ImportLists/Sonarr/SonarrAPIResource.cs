@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 
-namespace NzbDrone.Core.ImportLists.Sonarr
+namespace NzbDrone.Core.ImportLists.Feelarr
 {
-    public class SonarrSeries
+    public class FeelarrSeries
     {
         public string Title { get; set; }
         public string SortTitle { get; set; }
@@ -15,29 +15,29 @@ namespace NzbDrone.Core.ImportLists.Sonarr
         public int QualityProfileId { get; set; }
         public int LanguageProfileId { get; set; }
         public string RootFolderPath { get; set; }
-        public List<SonarrSeason> Seasons { get; set; }
+        public List<FeelarrSeason> Seasons { get; set; }
         public HashSet<int> Tags { get; set; }
     }
 
-    public class SonarrProfile
+    public class FeelarrProfile
     {
         public string Name { get; set; }
         public int Id { get; set; }
     }
 
-    public class SonarrTag
+    public class FeelarrTag
     {
         public string Label { get; set; }
         public int Id { get; set; }
     }
 
-    public class SonarrRootFolder
+    public class FeelarrRootFolder
     {
         public string Path { get; set; }
         public int Id { get; set; }
     }
 
-    public class SonarrSeason
+    public class FeelarrSeason
     {
         public int SeasonNumber { get; set; }
         public bool Monitored { get; set; }

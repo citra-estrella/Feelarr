@@ -10,10 +10,10 @@ using Microsoft.AspNetCore.Mvc.Filters;
 using NLog;
 using NzbDrone.Common.Instrumentation;
 using NzbDrone.Core.Datastore;
-using Sonarr.Http.REST.Attributes;
-using Sonarr.Http.Validation;
+using Feelarr.Http.REST.Attributes;
+using Feelarr.Http.Validation;
 
-namespace Sonarr.Http.REST
+namespace Feelarr.Http.REST
 {
     public abstract class RestController<TResource> : Controller
         where TResource : RestResource, new()

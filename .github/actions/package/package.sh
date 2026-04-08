@@ -12,8 +12,8 @@ for runtime in _output/*
 do
   name="${runtime##*/}"
   folderName="$runtime/$framework"
-  feelarrFolder="$folderName/Sonarr"
-  archiveName="Sonarr.$BRANCH.$SONARR_VERSION.$name"
+  feelarrFolder="$folderName/Feelarr"
+  archiveName="Feelarr.$BRANCH.$FEELARR_VERSION.$name"
 
   if [[ "$name" == 'UI' ]]; then
     continue
@@ -26,8 +26,8 @@ do
   
   echo "Setting permissions"
   find $feelarrFolder -name "ffprobe" -exec chmod a+x {} \;
-  find $feelarrFolder -name "Sonarr" -exec chmod a+x {} \;
-  find $feelarrFolder -name "Sonarr.Update" -exec chmod a+x {} \;
+  find $feelarrFolder -name "Feelarr" -exec chmod a+x {} \;
+  find $feelarrFolder -name "Feelarr.Update" -exec chmod a+x {} \;
   
   if [[ "$name" == *"osx"* ]]; then
     echo "Creating macOS package"
@@ -38,30 +38,30 @@ do
     rm -rf $packageFolder
     mkdir $packageFolder
       
-    cp -r distribution/macOS/Sonarr.app $packageFolder
-    mkdir -p $packageFolder/Sonarr.app/Contents/MacOS
+    cp -r distribution/macOS/Feelarr.app $packageFolder
+    mkdir -p $packageFolder/Feelarr.app/Contents/MacOS
       
     echo "Copying Binaries"
-    cp -r $feelarrFolder/* $packageFolder/Sonarr.app/Contents/MacOS
+    cp -r $feelarrFolder/* $packageFolder/Feelarr.app/Contents/MacOS
       
     echo "Removing Update Folder"
-    rm -r $packageFolder/Sonarr.app/Contents/MacOS/Sonarr.Update
+    rm -r $packageFolder/Feelarr.app/Contents/MacOS/Feelarr.Update
               
     echo "Packaging macOS app Artifact"
-    (cd $packageFolder; zip -rq "../../$artifactsFolder/$archiveName-app.zip" ./Sonarr.app)
+    (cd $packageFolder; zip -rq "../../$artifactsFolder/$archiveName-app.zip" ./Feelarr.app)
   fi
 
   echo "Packaging Artifact"
   if [[ "$name" == *"linux"* ]] || [[ "$name" == *"osx"* ]] || [[ "$name" == *"freebsd"* ]]; then
-    tar -zcf "./$artifactsFolder/$archiveName.tar.gz" -C $folderName Sonarr
+    tar -zcf "./$artifactsFolder/$archiveName.tar.gz" -C $folderName Feelarr
 	fi
     
   if [[ "$name" == *"win"* ]]; then
     if [ "$RUNNER_OS" = "Windows" ]
       then
-        (cd $folderName; 7z a -tzip "../../../$artifactsFolder/$archiveName.zip" ./Sonarr)
+        (cd $folderName; 7z a -tzip "../../../$artifactsFolder/$archiveName.zip" ./Feelarr)
       else
-      (cd $folderName; zip -rq "../../../$artifactsFolder/$archiveName.zip" ./Sonarr)
+      (cd $folderName; zip -rq "../../../$artifactsFolder/$archiveName.zip" ./Feelarr)
     fi
 	fi
 done

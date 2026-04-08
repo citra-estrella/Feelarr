@@ -13,11 +13,11 @@
     <PackageReference Include="DryIoc.Microsoft.DependencyInjection" Version="6.2.0" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\NzbDrone.Common\Sonarr.Common.csproj" />
-    <ProjectReference Include="..\NzbDrone.Core\Sonarr.Core.csproj" />
-    <ProjectReference Include="..\NzbDrone.SignalR\Sonarr.SignalR.csproj" />
-    <ProjectReference Include="..\Sonarr.Api.V3\Sonarr.Api.V3.csproj" />
-    <ProjectReference Include="..\Sonarr.Http\Sonarr.Http.csproj" />
+    <ProjectReference Include="..\NzbDrone.Common\Feelarr.Common.csproj" />
+    <ProjectReference Include="..\NzbDrone.Core\Feelarr.Core.csproj" />
+    <ProjectReference Include="..\NzbDrone.SignalR\Feelarr.SignalR.csproj" />
+    <ProjectReference Include="..\Feelarr.Api.V3\Feelarr.Api.V3.csproj" />
+    <ProjectReference Include="..\Feelarr.Http\Feelarr.Http.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="Interop.NetFwTypeLib">

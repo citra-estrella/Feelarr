@@ -10,7 +10,7 @@ permissions:
 jobs:
   action:
     runs-on: ubuntu-latest
-    if: github.repository == 'Sonarr/Sonarr'
+    if: github.repository == 'Feelarr/Feelarr'
     steps:
       - uses: dessant/support-requests@v4
         with:

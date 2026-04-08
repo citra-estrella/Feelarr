@@ -3,9 +3,9 @@ using NzbDrone.Core.ImportLists;
 using NzbDrone.Core.Validation;
 using NzbDrone.Core.Validation.Paths;
 using NzbDrone.SignalR;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.ImportLists
+namespace Feelarr.Api.V3.ImportLists
 {
     [V3ApiController]
     public class ImportListController : ProviderControllerBase<ImportListResource, ImportListBulkResource, IImportList, ImportListDefinition>

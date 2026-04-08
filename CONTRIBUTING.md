@@ -1,6 +1,6 @@
 # How to Contribute #
 
-We're always looking for people to help make Sonarr even better, there are a number of ways to contribute.
+We're always looking for people to help make Feelarr even better, there are a number of ways to contribute.
 
 ## Documentation ##
 Setup guides, [FAQ](https://wiki.servarr.com/feelarr/faq), the more information we have on the [wiki](https://wiki.servarr.com/feelarr) the better.
@@ -16,17 +16,18 @@ Setup guides, [FAQ](https://wiki.servarr.com/feelarr/faq), the more information 
 
 ### Getting started ###
 
-1. Fork Sonarr
+1. Fork Feelarr
 2. Clone the repository into your development machine. [*info*](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
 3. Install the required Node Packages `yarn install`
 4. Start webpack to monitor your dev environment for any frontend changes that need post processing using `yarn start` command.
-5. Build the project in Visual Studio, Setting startup project to `Sonarr.Console` and framework to `x86`
+5. Build the project in Visual Studio, Setting startup project to `Feelarr.Console` and framework to `x86`
 6. Debug the project in Visual Studio
 7. Open http://localhost:8989
 
 ### Contributing Code ###
-- If you're adding a new, already requested feature, please comment on [Github Issues](https://github.com/Sonarr/Sonarr/issues "Github Issues") so work is not duplicated (If you want to add something not already on there, please talk to us first)
-- Rebase from Sonarr's `develop` branch, don't merge
+
+- If you're adding a new, already requested feature, please comment on [Github Issues](https://github.com/Feelarr/Feelarr/issues "Github Issues") so work is not duplicated (If you want to add something not already on there, please talk to us first)
+- Rebase from Feelarr's `develop` branch, don't merge
 - Make meaningful commits, or squash them
 - Feel free to make a pull request before work is complete, this will let us see where its at and make comments/suggest improvements
 - Reach out to us on our [forums](https://forums.feelarr.tv/), [subreddit](https://www.reddit.com/r/feelarr/), [discord](https://discord.gg/Ex7FmFK), or [IRC](https://web.libera.chat/?channels=#feelarr) if you have any questions

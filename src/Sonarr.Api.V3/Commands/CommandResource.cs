@@ -5,9 +5,9 @@ using System.Text.Json.Serialization;
 using NzbDrone.Common.Extensions;
 using NzbDrone.Common.Http;
 using NzbDrone.Core.Messaging.Commands;
-using Sonarr.Http.REST;
+using Feelarr.Http.REST;
 
-namespace Sonarr.Api.V3.Commands
+namespace Feelarr.Api.V3.Commands
 {
     public class CommandResource : RestResource
     {

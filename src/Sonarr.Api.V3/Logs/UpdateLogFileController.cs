@@ -6,9 +6,9 @@ using NzbDrone.Common.Disk;
 using NzbDrone.Common.EnvironmentInfo;
 using NzbDrone.Common.Extensions;
 using NzbDrone.Core.Configuration;
-using Sonarr.Http;
+using Feelarr.Http;
 
-namespace Sonarr.Api.V3.Logs
+namespace Feelarr.Api.V3.Logs
 {
     [V3ApiController("log/file/update")]
     public class UpdateLogFileController : LogFileControllerBase
