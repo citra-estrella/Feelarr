@@ -12,7 +12,7 @@ for runtime in _output/*
 do
   name="${runtime##*/}"
   folderName="$runtime/$framework"
-  sonarrFolder="$folderName/Sonarr"
+  feelarrFolder="$folderName/Sonarr"
   archiveName="Sonarr.$BRANCH.$SONARR_VERSION.$name"
 
   if [[ "$name" == 'UI' ]]; then
@@ -22,12 +22,12 @@ do
   echo "Creating package for $name"
 
   echo "Copying UI"
-  cp -r $uiFolder $sonarrFolder
+  cp -r $uiFolder $feelarrFolder
   
   echo "Setting permissions"
-  find $sonarrFolder -name "ffprobe" -exec chmod a+x {} \;
-  find $sonarrFolder -name "Sonarr" -exec chmod a+x {} \;
-  find $sonarrFolder -name "Sonarr.Update" -exec chmod a+x {} \;
+  find $feelarrFolder -name "ffprobe" -exec chmod a+x {} \;
+  find $feelarrFolder -name "Sonarr" -exec chmod a+x {} \;
+  find $feelarrFolder -name "Sonarr.Update" -exec chmod a+x {} \;
   
   if [[ "$name" == *"osx"* ]]; then
     echo "Creating macOS package"
@@ -42,7 +42,7 @@ do
     mkdir -p $packageFolder/Sonarr.app/Contents/MacOS
       
     echo "Copying Binaries"
-    cp -r $sonarrFolder/* $packageFolder/Sonarr.app/Contents/MacOS
+    cp -r $feelarrFolder/* $packageFolder/Sonarr.app/Contents/MacOS
       
     echo "Removing Update Folder"
     rm -r $packageFolder/Sonarr.app/Contents/MacOS/Sonarr.Update

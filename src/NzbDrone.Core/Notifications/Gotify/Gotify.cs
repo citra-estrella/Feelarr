@@ -110,8 +110,8 @@ namespace NzbDrone.Core.Notifications.Gotify
                     isMarkdown = true;
 
                     sb.AppendLine("");
-                    sb.AppendLine("[Sonarr.tv](https://sonarr.tv)");
-                    payload.SetClickUrl("https://sonarr.tv");
+                    sb.AppendLine("[Sonarr.tv](https://feelarr.tv)");
+                    payload.SetClickUrl("https://feelarr.tv");
                 }
 
                 payload.Message = sb.ToString();

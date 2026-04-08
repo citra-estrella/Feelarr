@@ -79,7 +79,7 @@ class PageHeader extends Component {
             className={styles.donate}
             name={icons.HEART}
             aria-label={translate('Donate')}
-            to="https://sonarr.tv/donate.html"
+            to="https://feelarr.tv/donate.html"
             size={14}
             title={translate('Donate')}
           />

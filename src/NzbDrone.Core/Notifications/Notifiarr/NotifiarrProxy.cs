@@ -32,7 +32,7 @@ namespace NzbDrone.Core.Notifications.Notifiarr
         {
             try
             {
-                var request = new HttpRequestBuilder(URL + "/api/v1/notification/sonarr")
+                var request = new HttpRequestBuilder(URL + "/api/v1/notification/feelarr")
                     .Accept(HttpAccept.Json)
                     .SetHeader("X-API-Key", settings.ApiKey)
                     .Build();

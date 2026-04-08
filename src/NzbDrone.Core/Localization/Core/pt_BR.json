@@ -302,7 +302,7 @@
     "RestartReloadNote": "Observação: o {appName} reiniciará automaticamente e recarregará a IU durante o processo de restauração.",
     "SkipRedownload": "Ignorar o Redownload",
     "SkipRedownloadHelpText": "Impede que o {appName} tente baixar uma versão alternativa para este item",
-    "IRCLinkText": "#sonarr na Libera",
+    "IRCLinkText": "#feelarr na Libera",
     "LiberaWebchat": "Libera Webchat",
     "All": "Todos",
     "AudioInfo": "Informações do áudio",

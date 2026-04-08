@@ -152,7 +152,7 @@ jobs:
         hashes="$hashes ]"
         
         json="{\""branch\"":\""$branch\"", \""version\"":\""$version\"", \""lastCommit\"":\""$lastCommit\"", \""hashes\"":$hashes, \""gitHubRelease\"":true}"
-        url="https://services.sonarr.tv/v1/update"
+        url="https://services.feelarr.tv/v1/update"
         
         echo "Publishing update $version ($branch) to: $url"
         echo "$json"

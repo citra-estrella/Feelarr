@@ -614,7 +614,7 @@
         }
       }
     },
-    "/feed/v3/calendar/sonarr.ics": {
+    "/feed/v3/calendar/feelarr.ics": {
       "get": {
         "tags": [
           "CalendarFeed"

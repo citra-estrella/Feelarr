@@ -38,7 +38,7 @@ jobs:
       - name: Commit API Docs Change
         continue-on-error: true
         run: |
-          git config --global user.email "development@sonarr.tv"
+          git config --global user.email "development@feelarr.tv"
           git config --global user.name "Sonarr"
           git checkout -b api-docs
           git add src
@@ -46,7 +46,7 @@ jobs:
           then
             git commit -am 'Automated API Docs update' -m "ignore-downstream"
             git push -f --set-upstream origin api-docs
-            curl -X POST -H "Authorization: Bearer ${{ secrets.OPENAPI_PAT }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/sonarr/sonarr/pulls -d '{"head":"api-docs","base":"develop","title":"Update API docs"}'
+            curl -X POST -H "Authorization: Bearer ${{ secrets.OPENAPI_PAT }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/feelarr/feelarr/pulls -d '{"head":"api-docs","base":"develop","title":"Update API docs"}'
           else
             echo "No changes since last run"
           fi

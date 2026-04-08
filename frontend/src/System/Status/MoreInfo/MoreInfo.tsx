@@ -14,13 +14,13 @@ function MoreInfo() {
           {translate('HomePage')}
         </DescriptionListItemTitle>
         <DescriptionListItemDescription>
-          <Link to="https://sonarr.tv/">sonarr.tv</Link>
+          <Link to="https://feelarr.tv/">feelarr.tv</Link>
         </DescriptionListItemDescription>
 
         <DescriptionListItemTitle>{translate('Wiki')}</DescriptionListItemTitle>
         <DescriptionListItemDescription>
-          <Link to="https://wiki.servarr.com/sonarr">
-            wiki.servarr.com/sonarr
+          <Link to="https://wiki.servarr.com/feelarr">
+            wiki.servarr.com/feelarr
           </Link>
         </DescriptionListItemDescription>
 
@@ -28,31 +28,31 @@ function MoreInfo() {
           {translate('Forums')}
         </DescriptionListItemTitle>
         <DescriptionListItemDescription>
-          <Link to="https://forums.sonarr.tv/">forums.sonarr.tv</Link>
+          <Link to="https://forums.feelarr.tv/">forums.feelarr.tv</Link>
         </DescriptionListItemDescription>
 
         <DescriptionListItemTitle>
           {translate('Twitter')}
         </DescriptionListItemTitle>
         <DescriptionListItemDescription>
-          <Link to="https://twitter.com/sonarrtv">@sonarrtv</Link>
+          <Link to="https://twitter.com/feelarrtv">@feelarrtv</Link>
         </DescriptionListItemDescription>
 
         <DescriptionListItemTitle>
           {translate('Discord')}
         </DescriptionListItemTitle>
         <DescriptionListItemDescription>
-          <Link to="https://discord.sonarr.tv/">discord.sonarr.tv</Link>
+          <Link to="https://discord.feelarr.tv/">discord.feelarr.tv</Link>
         </DescriptionListItemDescription>
 
         <DescriptionListItemTitle>{translate('IRC')}</DescriptionListItemTitle>
         <DescriptionListItemDescription>
-          <Link to="irc://irc.libera.chat/#sonarr">
+          <Link to="irc://irc.libera.chat/#feelarr">
             {translate('IRCLinkText')}
           </Link>
         </DescriptionListItemDescription>
         <DescriptionListItemDescription>
-          <Link to="https://web.libera.chat/?channels=#sonarr">
+          <Link to="https://web.libera.chat/?channels=#feelarr">
             {translate('LiberaWebchat')}
           </Link>
         </DescriptionListItemDescription>
@@ -61,7 +61,7 @@ function MoreInfo() {
           {translate('Donations')}
         </DescriptionListItemTitle>
         <DescriptionListItemDescription>
-          <Link to="https://sonarr.tv/donate">sonarr.tv/donate</Link>
+          <Link to="https://feelarr.tv/donate">feelarr.tv/donate</Link>
         </DescriptionListItemDescription>
 
         <DescriptionListItemTitle>
@@ -77,7 +77,7 @@ function MoreInfo() {
           {translate('FeatureRequests')}
         </DescriptionListItemTitle>
         <DescriptionListItemDescription>
-          <Link to="https://forums.sonarr.tv/">forums.sonarr.tv</Link>
+          <Link to="https://forums.feelarr.tv/">forums.feelarr.tv</Link>
         </DescriptionListItemDescription>
         <DescriptionListItemDescription>
           <Link to="https://github.com/Sonarr/Sonarr/issues">

@@ -1,17 +1,17 @@
-# This file is owned by the sonarr package, DO NOT MODIFY MANUALLY
-# Instead use 'dpkg-reconfigure -plow sonarr' to modify User/Group/UMask/-data
-# Or use systemd built-in override functionality using 'systemctl edit sonarr'
+# This file is owned by the feelarr package, DO NOT MODIFY MANUALLY
+# Instead use 'dpkg-reconfigure -plow feelarr' to modify User/Group/UMask/-data
+# Or use systemd built-in override functionality using 'systemctl edit feelarr'
 [Unit]
 Description=Sonarr Daemon
 After=network.target
 
 [Service]
-User=sonarr
-Group=sonarr
+User=feelarr
+Group=feelarr
 UMask=002
 
 Type=simple
-ExecStart=/opt/Sonarr/Sonarr -nobrowser -data=/var/lib/sonarr
+ExecStart=/opt/Sonarr/Sonarr -nobrowser -data=/var/lib/feelarr
 TimeoutStopSec=20
 KillMode=process
 Restart=on-failure

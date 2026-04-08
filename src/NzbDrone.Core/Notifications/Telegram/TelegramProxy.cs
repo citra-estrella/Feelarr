@@ -70,7 +70,7 @@ namespace NzbDrone.Core.Notifications.Telegram
 
                 var links = new List<TelegramLink>
                     {
-                        new TelegramLink("Sonarr.tv", "https://sonarr.tv")
+                        new TelegramLink("Sonarr.tv", "https://feelarr.tv")
                     };
 
                 var testMessageTitle = settings.IncludeAppNameInTitle ? brandedTitle : title;

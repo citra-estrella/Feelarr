@@ -52,7 +52,7 @@ namespace NzbDrone.RuntimePatches
 
             if (patches.Any())
             {
-                var harmony = new Harmony("tv.sonarr");
+                var harmony = new Harmony("tv.feelarr");
 
                 foreach (var patch in patches)
                 {

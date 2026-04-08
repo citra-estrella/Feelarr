@@ -96,7 +96,7 @@ function merge(initialState, persistedState) {
   return computedState;
 }
 
-const KEY = 'sonarr';
+const KEY = 'feelarr';
 
 const config = {
   slicer,

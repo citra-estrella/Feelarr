@@ -3,8 +3,8 @@
 
 #define AppName "Sonarr"
 #define AppPublisher "Team Sonarr"
-#define AppURL "https://sonarr.tv/"
-#define ForumsURL "https://forums.sonarr.tv/"
+#define AppURL "https://feelarr.tv/"
+#define ForumsURL "https://forums.feelarr.tv/"
 #define AppExeName "Sonarr.exe"
 #define BuildNumber "4.0"
 #define BuildNumber GetEnv('SONARR_VERSION')

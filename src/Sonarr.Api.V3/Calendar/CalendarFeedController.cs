@@ -43,7 +43,7 @@ namespace Sonarr.Api.V3.Calendar
             var allSeries = _seriesService.GetAllSeries();
             var calendar = new Ical.Net.Calendar
             {
-                ProductId = "-//sonarr.tv//Sonarr//EN"
+                ProductId = "-//feelarr.tv//Sonarr//EN"
             };
 
             var calendarName = "Sonarr TV Schedule";

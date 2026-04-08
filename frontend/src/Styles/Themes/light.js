@@ -1,5 +1,5 @@
-const sonarrBlue = '#35c5f4';
-const sonarrAlternateBlue = '#2193b5';
+const feelarrBlue = '#35c5f4';
+const feelarrAlternateBlue = '#2193b5';
 const darkGray = '#888';
 const mediumGray = '#999';
 const gray = '#adadad';
@@ -24,10 +24,10 @@ module.exports = {
   successColor: '#27c24c',
   dangerColor: '#f05050',
   warningColor: '#ffa500',
-  infoColor: sonarrBlue,
+  infoColor: feelarrBlue,
   purple,
   pink,
-  sonarrBlue,
+  feelarrBlue,
   helpTextColor: '#909293',
   darkGray,
   gray,
@@ -36,8 +36,8 @@ module.exports = {
 
   // Theme Colors
 
-  themeBlue: sonarrBlue,
-  themeAlternateBlue: sonarrAlternateBlue,
+  themeBlue: feelarrBlue,
+  themeAlternateBlue: feelarrAlternateBlue,
   themeRed: '#c4273c',
   themeDarkColor: '#3a3f51',
   themeLightColor: '#4f566f',
@@ -59,7 +59,7 @@ module.exports = {
   linkHoverColor: '#1b72e2',
 
   // Header
-  pageHeaderBackgroundColor: sonarrAlternateBlue,
+  pageHeaderBackgroundColor: feelarrAlternateBlue,
 
   // Sidebar
 

@@ -1400,7 +1400,7 @@
     "NotificationsNtfySettingsAccessToken": "Zugriffs-Token",
     "ExportCustomFormat": "Benutzerdefiniertes Format exportieren",
     "FormatTimeSpanDays": "{days}d {time}",
-    "IRCLinkText": "#sonarr auf Libera",
+    "IRCLinkText": "#feelarr auf Libera",
     "ImportList": "Importliste",
     "ImportListStatusAllPossiblePartialFetchHealthCheckMessage": "Alle Listen erfordern manuelle Interaktion aufgrund möglicher Teilabfragen",
     "ImportListsAniListSettingsImportCancelledHelpText": "Medien: Serie wurde abgebrochen",

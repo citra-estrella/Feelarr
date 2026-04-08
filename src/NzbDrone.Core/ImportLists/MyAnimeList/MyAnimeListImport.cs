@@ -24,7 +24,7 @@ namespace NzbDrone.Core.ImportLists.MyAnimeList
         private readonly IImportListRepository _importListRepository;
         private readonly IHttpRequestBuilderFactory _requestBuilder;
 
-        // This constructor the first thing that is called when sonarr creates a button
+        // This constructor the first thing that is called when feelarr creates a button
         public MyAnimeListImport(IImportListRepository netImportRepository, IHttpClient httpClient, IImportListStatusService importListStatusService, IConfigService configService, IParsingService parsingService, ILocalizationService localizationService, ISonarrCloudRequestBuilder requestBuilder, Logger logger)
             : base(httpClient, importListStatusService, configService, parsingService, localizationService, logger)
         {

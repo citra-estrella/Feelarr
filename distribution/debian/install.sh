@@ -30,7 +30,7 @@ if [ "$EUID" -ne 0 ]; then
     exit
 fi
 
-app="sonarr"
+app="feelarr"
 app_port="8989"
 app_prereq="curl sqlite3 wget"
 app_umask="0002"
@@ -102,7 +102,7 @@ apt update && apt install -y $app_prereq
 echo ""
 ARCH=$(dpkg --print-architecture)
 # get arch
-dlbase="https://services.sonarr.tv/v1/download/$branch/latest?version=4&os=linux"
+dlbase="https://services.feelarr.tv/v1/download/$branch/latest?version=4&os=linux"
 case "$ARCH" in
 "amd64") DLURL="${dlbase}&arch=x64" ;;
 "armhf") DLURL="${dlbase}&arch=arm" ;;

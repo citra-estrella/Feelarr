@@ -1674,7 +1674,7 @@
     "FilterEpisodesPlaceholder": "Фильтровать эпизоды по названию или номеру",
     "FilterGreaterThan": "больше чем",
     "FormatDateTimeRelative": "{relativeDay}, {formattedDate} {formattedTime}",
-    "IRCLinkText": "#sonarr на Либере",
+    "IRCLinkText": "#feelarr на Либере",
     "ICalFeedHelpText": "Скопируйте этот URL-адрес своим клиентам или нажмите, чтобы подписаться, если ваш браузер поддерживает Webcal",
     "ImportListsLoadError": "Невозможно загрузить списки импорта",
     "ImportListsAniListSettingsImportNotYetReleasedHelpText": "Медиа: Выход в эфир еще не начался",

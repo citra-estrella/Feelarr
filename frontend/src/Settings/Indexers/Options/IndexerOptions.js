@@ -93,7 +93,7 @@ function IndexerOptions(props) {
                 unit="minutes"
                 helpText={translate('RssSyncIntervalHelpText')}
                 helpTextWarning={translate('RssSyncIntervalHelpTextWarning')}
-                helpLink="https://wiki.servarr.com/sonarr/faq#how-does-sonarr-find-episodes"
+                helpLink="https://wiki.servarr.com/feelarr/faq#how-does-feelarr-find-episodes"
                 onChange={onInputChange}
                 {...settings.rssSyncInterval}
               />

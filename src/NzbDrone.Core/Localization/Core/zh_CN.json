@@ -275,7 +275,7 @@
     "RemotePathMappingGenericPermissionsHealthCheckMessage": "下载客户端{downloadClientName}将文件下载在{path}中，但{appName}无法找到此目录。您可能需要调整文件夹的权限。",
     "RemotePathMappingLocalWrongOSPathHealthCheckMessage": "本地下载客户端{downloadClientName}将文件下载在{path}中，但这不是有效的{osName}路径。查看您的下载客户端设置。",
     "RemotePathMappingRemoteDownloadClientHealthCheckMessage": "远程下载客户端{downloadClientName}报告了{path}中的文件，但此目录似乎不存在。可能缺少远程路径映射。",
-    "IRCLinkText": "#sonarr - Libera",
+    "IRCLinkText": "#feelarr - Libera",
     "LiberaWebchat": "Libera聊天",
     "RemotePathMappingFilesBadDockerPathHealthCheckMessage": "您正在使用Docker；下载客户端{downloadClientName}报告了{path}中的文件，但这不是有效的{osName}中的路径。查看Docker路径映射并更新下载客户端设置。",
     "RemotePathMappingFilesGenericPermissionsHealthCheckMessage": "下载客户端{downloadClientName}报告的文件在{path}，但{appName}无法查看此目录。您可能需要调整文件夹的权限。",

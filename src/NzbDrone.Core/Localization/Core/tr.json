@@ -1676,7 +1676,7 @@
     "ImportListsTraktSettingsListTypeHelpText": "İçe aktarmak istediğiniz listenin türü",
     "FailedToLoadUiSettingsFromApi": "API'den kullanıcı arayüzü ayarları alınamadı",
     "FilterEqual": "eşit",
-    "IRCLinkText": "#sonarr Daima Özgür",
+    "IRCLinkText": "#feelarr Daima Özgür",
     "EpisodeTitleRequiredHelpText": "Bölüm başlığı adlandırma biçimindeyse ve bölüm başlığı TBA ise 48 saate kadar içe aktarmayı önleyin",
     "FullSeason": "Tam Sezon",
     "IndexerLongTermStatusUnavailableHealthCheckMessage": "6 saatten uzun süren hatalar nedeniyle kullanılamayan indeksleyiciler: {indexerNames}",

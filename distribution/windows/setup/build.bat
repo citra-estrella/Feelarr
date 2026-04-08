@@ -4,4 +4,4 @@
 @REM SET FRAMEWORK=net6.0
 @REM SET RUNTIME=win-x64
 
-inno\ISCC.exe sonarr.iss
+inno\ISCC.exe feelarr.iss

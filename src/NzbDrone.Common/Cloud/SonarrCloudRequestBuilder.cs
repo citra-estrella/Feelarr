@@ -12,10 +12,10 @@ namespace NzbDrone.Common.Cloud
     {
         public SonarrCloudRequestBuilder()
         {
-            Services = new HttpRequestBuilder("https://services.sonarr.tv/v1/")
+            Services = new HttpRequestBuilder("https://services.feelarr.tv/v1/")
                 .CreateFactory();
 
-            SkyHookTvdb = new HttpRequestBuilder("https://skyhook.sonarr.tv/v1/tvdb/{route}/{language}/")
+            SkyHookTvdb = new HttpRequestBuilder("https://skyhook.feelarr.tv/v1/tvdb/{route}/{language}/")
                 .SetSegment("language", "en")
                 .CreateFactory();
         }

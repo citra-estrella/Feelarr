@@ -157,7 +157,7 @@ class AddNewSeries extends Component {
                 <div className={styles.noResults}>{translate('CouldNotFindResults', { term })}</div>
                 <div>{translate('SearchByTvdbId')}</div>
                 <div>
-                  <Link to="https://wiki.servarr.com/sonarr/faq#why-cant-i-add-a-new-series-when-i-know-the-tvdb-id">
+                  <Link to="https://wiki.servarr.com/feelarr/faq#why-cant-i-add-a-new-series-when-i-know-the-tvdb-id">
                     {translate('WhyCantIFindMyShow')}
                   </Link>
                 </div>

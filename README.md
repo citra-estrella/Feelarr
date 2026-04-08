@@ -1,6 +1,6 @@
 # <img width="24px" src="./Logo/256.png" alt="Sonarr"></img> Sonarr
 
-[![Translated](https://translate.servarr.com/widget/servarr/sonarr/svg-badge.svg)](https://translate.servarr.com/engage/servarr/)
+[![Translated](https://translate.servarr.com/widget/servarr/feelarr/svg-badge.svg)](https://translate.servarr.com/engage/servarr/)
 [![Backers on Open Collective](https://opencollective.com/Sonarr/backers/badge.svg)](#backers)
 [![Sponsors on Open Collective](https://opencollective.com/Sonarr/sponsors/badge.svg)](#sponsors)
 [![Mega Sponsors on Open Collective](https://opencollective.com/Sonarr/megasponsors/badge.svg)](#mega-sponsors)
@@ -9,22 +9,22 @@ Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS fee
 
 ## Getting Started
 
-- [Download/Installation](https://sonarr.tv/#downloads-v3)
-- [FAQ](https://wiki.servarr.com/sonarr/faq)
+- [Download/Installation](https://feelarr.tv/#downloads-v3)
+- [FAQ](https://wiki.servarr.com/feelarr/faq)
 - [Wiki](https://wiki.servarr.com/Sonarr)
-- [v4 Beta API Documentation](https://sonarr.tv/docs/api)
-- [Donate](https://sonarr.tv/donate)
+- [v4 Beta API Documentation](https://feelarr.tv/docs/api)
+- [Donate](https://feelarr.tv/donate)
 
 ## Support
 
 Note: GitHub Issues are for Bugs and Feature Requests Only
 
-- [Forums](https://forums.sonarr.tv/)
+- [Forums](https://forums.feelarr.tv/)
 - [Discord](https://discord.gg/M6BvZn5)
 - [GitHub - Bugs and Feature Requests Only](https://github.com/Sonarr/Sonarr/issues)
-- [IRC](https://web.libera.chat/?channels=#sonarr)
-- [Reddit](https://www.reddit.com/r/sonarr)
-- [Wiki](https://wiki.servarr.com/sonarr)
+- [IRC](https://web.libera.chat/?channels=#feelarr)
+- [Reddit](https://www.reddit.com/r/feelarr)
+- [Wiki](https://wiki.servarr.com/feelarr)
 
 ## Features
 
@@ -53,19 +53,19 @@ This project exists thanks to all the people who contribute. [Contribute](CONTRI
 ### Supporters
 
 This project would not be possible without the support of our users and software providers.
-[**Become a sponsor or backer**](https://opencollective.com/sonarr) to help us out!
+[**Become a sponsor or backer**](https://opencollective.com/feelarr) to help us out!
 
 #### Mega Sponsors
 
-[![Sponsors](https://opencollective.com/sonarr/tiers/mega-sponsor.svg?width=890)](https://opencollective.com/sonarr/contribute/mega-sponsor-21443/checkout)
+[![Sponsors](https://opencollective.com/feelarr/tiers/mega-sponsor.svg?width=890)](https://opencollective.com/feelarr/contribute/mega-sponsor-21443/checkout)
 
 #### Sponsors
 
-[![Flexible Sponsors](https://opencollective.com/sonarr/sponsors.svg?width=890)](https://opencollective.com/sonarr/contribute/sponsor-21457/checkout)
+[![Flexible Sponsors](https://opencollective.com/feelarr/sponsors.svg?width=890)](https://opencollective.com/feelarr/contribute/sponsor-21457/checkout)
 
 #### Backers
 
-[![Backers](https://opencollective.com/sonarr/backers.svg?width=890)](https://opencollective.com/sonarr/contribute/backer-21442/checkout)
+[![Backers](https://opencollective.com/feelarr/backers.svg?width=890)](https://opencollective.com/feelarr/contribute/backer-21442/checkout)
 
 #### JetBrains
 
